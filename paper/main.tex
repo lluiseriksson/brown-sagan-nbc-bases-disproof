@@ -35,7 +35,7 @@
 \maketitle
 
 \begin{abstract}
-Brown and Sagan (Eur.\ J.\ Combin.\ 30 (2009), 1786 to 1800) constructed a canonical candidate monomial set $L(G)$ for the quotient $R_F(G)$ of the Stanley-Reisner ring of the broken circuit complex of a connected graph $G$ modulo Brown's linear system of parameters, and conjectured (Conjecture~6.2) that every graph admits a standard edge ordering for which $L(G)$ is a basis of $R_F(G)$. Egilsson and Kubitzke (2010) extended the construction to regular matroids, showed that the non-graphic, non-cographic matroid $R_{10}$ fails, and conjectured (Conjecture~22) that every graphic and every cographic matroid admits an NBC basis. We unconditionally disprove both conjectures over every field $F$ of arbitrary characteristic, together with Brown and Sagan's doubly-ordered variant. First, we establish orientation invariance, an integral Hermite normal form criterion, and a block factorization theorem showing that a connected graph admits an NBC basis over $F$ if and only if every 2-connected block does. Second, for every integer $s \ge 2$, we prove analytically that the 2-connected planar uniform $s$-subdivision $K_4^{(s)}$ ($p=6s-2$, $q=6s$, cycle rank $k=3$, whose matroid is both graphic and cographic) has $\dim_F R_F(K_4^{(s)}) = 16s^3 - 15s^2 + 6s - 1$, while across all $576$ spanning-tree and double-ordering classes its candidate cardinality satisfies $|L(K_4^{(s)})| - \dim_F R_F(K_4^{(s)}) \ge (s-1)^2(2s-1) \ge 3 > 0$, falling into exactly $13$ cubic gap polynomials ($4$ for single orderings). Extending to all six residue classes of balanced planar $K_4$-subdivisions $K_4^{\mathrm{bal}}(p)$ proves failure at minimal cycle rank $k=3$ for every integer $p \ge 10$ under all single standard orderings, and for all $p \in \{10,12\} \cup \{p \in \Z : p \ge 15\}$ under all double orderings; among all $64$ subdivisions of $K_4$ with path lengths in $\{1,2\}^6$, $K_4^{(2)}$ is the unique counterexample. Third, we establish exact sharp minimality thresholds over every field $F$ for all three primary graph invariants: cycle rank $k_{\min}=3$, edge count $q_{\min}=10$ (witnessed by two 2-connected planar 7-vertex graphs $G_{7,10}^{(1)}$ and $\Prism^{(2)}$), and vertex count $p_{\min}=6$ (witnessed by the 3-connected planar octahedron $K_{2,2,2}$), and we give 3-connected named counterexamples including the planar dual pair $(Q_3, K_{2,2,2})$, the self-dual planar wheel $W_6$, $K_{3,4}$, and the Wagner graph $M_8$. Finally, answering the structural questions of Egilsson and Kubitzke, we show that the NBC-basis property is closed under neither series extensions nor deletion/contraction minors, exhibit an explicit characteristic-2 separation on $\Prism^{(1)}$ (exact lattice index $\Delta_4 = 2$, basis if and only if $\charF(F) \ne 2$), and prove that $\Prism^{(3)}$ admits an NBC basis over every field $F$ via complementary characteristic-3 ($\Delta_6=3$) and characteristic-2 ($\Delta_6=4$) orderings while admitting no universal standard ordering valid over all fields simultaneously. All infinite-family theorems are formally proved in Lean~4.36.0 (pure \texttt{Init}, standard axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$), and all finite-graph, threshold, kernel, and unimodular claims are independently certified by an exact integer zero-float verification suite.
+Brown and Sagan (Eur.\ J.\ Combin.\ 30 (2009), 1786 to 1800) constructed a canonical candidate monomial set $L(G)$ for the quotient $R_F(G)$ of the Stanley-Reisner ring of the broken circuit complex of a connected graph $G$ modulo Brown's linear system of parameters, and conjectured (Conjecture~6.2) that every graph admits a standard edge ordering for which $L(G)$ is a basis of $R_F(G)$. Egilsson and Kubitzke (2010) extended the construction to regular matroids, showed that the non-graphic, non-cographic matroid $R_{10}$ fails, and conjectured (Conjecture~22) that every graphic and every cographic matroid admits an NBC basis. We unconditionally disprove both conjectures over every field $F$ of arbitrary characteristic, together with a doubly-ordered two-permutation variant. First, we establish orientation invariance, an integral Hermite normal form criterion, and an integral block factorization theorem showing that a loopless graph admits an NBC basis over $F$ (or over $\Z$) if and only if every block (including bridges) does. Second, for every integer $s \ge 2$, we prove analytically that the 2-connected planar uniform $s$-subdivision $K_4^{(s)}$ ($p=6s-2$, $q=6s$, cycle rank $k=3$, whose matroid is both graphic and cographic) has $\dim_F R_F(K_4^{(s)}) = 16s^3 - 15s^2 + 6s - 1$, while across all $576$ spanning-tree and double-ordering classes its candidate cardinality satisfies $|L(K_4^{(s)})| - \dim_F R_F(K_4^{(s)}) \ge (s-1)^2(2s-1) \ge 3 > 0$, falling into exactly $13$ cubic gap polynomials ($4$ for single orderings). Extending to all six residue classes of balanced planar $K_4$-subdivisions $K_4^{\mathrm{bal}}(p)$ proves failure at minimal cycle rank $k=3$ for every integer $p \ge 10$ under all single standard orderings, and for all $p \in \{10,12\} \cup \{p \in \Z : p \ge 15\}$ under all double orderings; among all $64$ subdivisions of $K_4$ with path lengths in $\{1,2\}^6$, $K_4^{(2)}$ is the unique counterexample. Third, we establish exact sharp minimality thresholds over every field $F$ for all three primary graph invariants: cycle rank $k_{\min}=3$, edge count $q_{\min}=10$ (witnessed by two 2-connected planar 7-vertex graphs $G_{7,10}^{(1)}$ and $\Prism^{(2)}$), and vertex count $p_{\min}=6$ (witnessed by the 4-connected planar octahedron $K_{2,2,2}$), and we give 3-connected named counterexamples including the planar dual pair $(Q_3, K_{2,2,2})$, the self-dual planar wheel $W_6$, $K_{3,4}$, and the Wagner graph $M_8$. Finally, addressing the structural questions of Egilsson and Kubitzke, we show that the NBC-basis property is closed under neither series extensions nor edge contractions (hence not minor-closed), exhibit an explicit characteristic-2 separation on $\Prism^{(1)}$ (exact lattice index $\Delta_4 = 2$, basis if and only if $\charF(F) \ne 2$), and prove that $\Prism^{(3)}$ admits an NBC basis over every field $F$ via complementary characteristic-3 ($\Delta_6=3$) and characteristic-2 ($\Delta_6=4$) orderings while admitting no universal standard ordering valid over all fields simultaneously. The encoded all-$s \ge 2$ and all-$p \ge 10$ symbolic inclusion-exclusion and 15-partition cardinality-excess theorems for $K_4^{(s)}$ and $K_4^{\mathrm{bal}}(p)$ (together with the core algebraic lemmas) are formally proved in Lean~4.36.0 (pure \texttt{Init}, standard axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$), while the graph-theoretic reductions and finite-graph, threshold, kernel, unimodular, and two-sided HNF lattice-index claims are proved in the manuscript and independently certified by an exact integer zero-float verification suite.
 \end{abstract}
 
 \section{Introduction}
@@ -46,7 +46,7 @@ Let $G = (V, E)$ be a finite connected loopless graph with $p = |V|$ vertices, $
 \end{equation}
 where $T_G(x, y)$ is the Tutte polynomial of $G$.
 
-Because $\NBC(G)$ is shellable (Provan; Bj\"orner), its Stanley-Reisner ring $F[\NBC(G)] = F[x_1, \dots, x_q]/I(G)$ over any field $F$ is Cohen-Macaulay of Krull dimension $r = p - 1$, where $I(G) = \langle x^{\overline{C}} : C \in \mathcal{C}(G) \rangle$. For any spanning tree $T$ of $G$ and each $e \in T$, let $D_e \subseteq E(G)$ denote the fundamental cocircuit (bond) of $e$ with respect to $T$. Brown~\cite{bro:cpo} proved that the linear forms $\theta_e$ ($e \in T$) supported on $D_e$ (with signs $\pm 1$ determined by an orientation of $G$ and of $D_e$) form a homogeneous system of parameters (hsop) of degree one for $F[\NBC(G)]$ over every field $F$ (Brown and Sagan~\cite[Theorems~2.1 and~6.1]{bs:mbb}). Consequently, the Artinian quotient
+Because $\NBC(G)$ is shellable (Provan~\cite{pro:dec}; Bj\"orner~\cite{bjo:hsm}), its Stanley-Reisner ring $F[\NBC(G)] = F[x_1, \dots, x_q]/I(G)$ over any field $F$ is Cohen-Macaulay of Krull dimension $r = p - 1$, where $I(G) = \langle x^{\overline{C}} : C \in \mathcal{C}(G) \rangle$. For any spanning tree $T$ of $G$ and each $e \in T$, let $D_e \subseteq E(G)$ denote the fundamental cocircuit (bond) of $e$ with respect to $T$. Brown~\cite{bro:cpo} proved that the linear forms $\theta_e$ ($e \in T$) supported on $D_e$ (with signs $\pm 1$ determined by an orientation of $G$ and of $D_e$) form a homogeneous system of parameters (hsop) of degree one for $F[\NBC(G)]$ over every field $F$ (Brown and Sagan~\cite[Theorems~2.1 and~6.1]{bs:mbb}). Consequently, the Artinian quotient
 \begin{equation}\label{eq:RG}
 R_F(G) = \frac{F[x_1, \dots, x_q]}{I(G) + \langle \theta_e : e \in T \rangle}
 \end{equation}
@@ -56,13 +56,13 @@ By the Macaulay-Stanley theorem~\cite{mac:pet,sta:ubc}, $R_F(G)$ admits a monomi
 \[
 L(G) = \Mon(k) \setminus U\bigl(m_{\overline{C}} : C \in \mathcal{C}(G)\bigr).
 \]
-When $L(G)$ is an $F$-vector-space basis of $R_F(G)$, it is called an \emph{NBC basis}. Brown and Sagan proved via a degree-2 deletion-contraction theorem (\cite[Theorem~3.2]{bs:mbb}) that generalized theta graphs (\cite[Theorem~4.1]{bs:mbb}) and phi graphs (\cite[Theorem~4.4]{bs:mbb}) admit NBC bases, and formulated their central conjecture:
+When $L(G)$ is an $F$-vector-space basis of $R_F(G)$, it is called an \emph{NBC basis}. Brown and Sagan proved via a degree-2 deletion-contraction theorem (\cite[Theorem~3.2]{bs:mbb}) that generalized theta graphs (\cite[Theorem~4.2]{bs:mbb}; Theorem~4.1 in the 2006 arXiv preprint) and phi graphs (\cite[Theorem~4.4]{bs:mbb}) admit NBC bases, and formulated their central conjecture:
 
 \medskip
 \noindent\textbf{Conjecture (Brown and Sagan~\cite[Conjecture~6.2]{bs:mbb}).} \emph{Let $G$ be any graph. Then there is a standard ordering of $E(G)$ such that $L(G)$ is a basis for $R_F(G)$.}
 \medskip
 
-\noindent In working notes appended to the preprint of~\cite{bs:mbb}, Brown and Sagan also considered a relaxed \emph{doubly-ordered} variant allowing two independent orderings on the chords $\{e_1, \dots, e_k\}$: one ordering $\pi_{\mathrm{del}}$ governing which chord is deleted to form broken circuits $\overline{C}$, and a second ordering $\pi_{\mathrm{var}}$ governing the variable selection $d_j$ in $m_{\overline{C}}$.
+\noindent In unrendered working notes appended after \verb|\end{document}| in the LaTeX source \texttt{mbb.tex} (lines 1365 to 1413) of \texttt{arXiv:math/0601619}, Brown and Sagan also formulated a relaxed \emph{doubly-ordered} variant allowing two independent orderings on the chords $\{e_1, \dots, e_k\}$: one ordering $\pi_{\mathrm{del}}$ governing which chord is deleted to form broken circuits $\overline{C}$, and a second ordering $\pi_{\mathrm{var}}$ governing the variable selection $d_j$ in $m_{\overline{C}}$. We treat this precisely defined two-order variant alongside Conjecture~6.2.
 
 Egilsson and Kubitzke~\cite{ek:nbc} extended the linear system of parameters and the definition of an NBC basis to all regular matroids (\cite[Theorem~11 and Definition~1]{ek:nbc}), proved a matroid deletion-contraction theorem (\cite[Theorem~16]{ek:nbc}), verified that the non-graphic cographic matroid $M^*(K_{3,3})$ admits an NBC basis (\cite[Example~4]{ek:nbc}), and proved by exhaustive computation that the regular matroid $R_{10}$ (which is neither graphic nor cographic) admits no NBC basis (\cite[Example~5]{ek:nbc}). This led them to conjecture:
 
@@ -77,7 +77,7 @@ Egilsson and Kubitzke~\cite{ek:nbc} extended the linear system of parameters and
 We resolve both conjectures negatively in full generality over every field $F$ of arbitrary characteristic, establish exact sharp thresholds in every fundamental graph parameter, and answer the structural and characteristic questions of~\cite{bs:mbb,ek:nbc}:
 
 \begin{enumerate}[leftmargin=2em]
-  \item \textbf{Orientation invariance, integral criterion, and block factorization (Propositions~\ref{prop:orient} and~\ref{prop:block}).} For any connected loopless graph $G$ and standard ordering, whether $L(G)$ is a basis of $R_F(G)$ is completely independent of all edge and cocircuit orientations and is governed by the integer projection matrices $M_{\Z,d}$ of $J_{\Z}(G)_d$ onto $\Mon_d(k) \setminus L(G)_d$: a rank drop over $\Q$ certifies failure over every field $F$ simultaneously, whereas a full-rank integral matrix with Hermite normal form determinant $\Delta_d$ certifies success if and only if $\charF(F) \nmid \prod_d \Delta_d$. Moreover, a connected graph $G$ admits an NBC basis over $F$ if and only if every 2-connected block of $G$ does.
+  \item \textbf{Orientation invariance, integral criterion, and block factorization (Propositions~\ref{prop:orient} and~\ref{prop:block}).} For any loopless graph $G$ and standard ordering, whether $L(G)$ is a basis of $R_F(G)$ is completely independent of all edge and cocircuit orientations and is governed by the integer projection matrices $M_{\Z,d}$ of $J_{\Z}(G)_d$ onto $\Mon_d(k) \setminus L(G)_d$: a rank drop over $\Q$ certifies failure over every field $F$ simultaneously, whereas full rational rank with exact Hermite normal form lattice index $\Delta_d$ certifies success if and only if $\charF(F) \nmid \prod_{d=1}^{D} \Delta_d$. Extending Brown and Sagan's block tensor decomposition of $F[\NBC(G)]$ (\cite[eq.~(3)]{bs:mbb}) to $L(G)$ and to $\Z$-bases, a loopless graph $G$ admits an NBC basis over $F$ (respectively, a unimodular $\Z$-NBC basis) if and only if every block (including bridges $K_2$) does.
 
   \item \textbf{Unconditional analytic disproof for all uniform planar subdivisions $K_4^{(s)}$, $s \ge 2$ (Theorem~\ref{thm:k4_uniform}).} For every integer $s \ge 2$, the 2-connected planar graph $K_4^{(s)}$ ($p=6s-2$, $q=6s$, $k=3$, whose graphic matroid $M(K_4^{(s)}) \cong M^*((K_4^{(s)})^*)$ is simultaneously graphic and cographic) has $\dim_F R_F(K_4^{(s)}) = 16s^3 - 15s^2 + 6s - 1$. Across all $16 s^3$ spanning trees and all chord orderings, the candidate cardinality $|L(K_4^{(s)})|$ collapses into $96$ single-ordering classes ($4$ distinct cubic gap polynomials) and $576$ double-ordering classes ($13$ distinct cubic gap polynomials), satisfying the universal sharp lower bound
   \[
@@ -91,33 +91,33 @@ We resolve both conjectures negatively in full generality over every field $F$ o
   \begin{itemize}
     \item \emph{Cycle rank $k_{\min} = 3$:} every loopless connected graph with $k \le 2$ admits a unimodular $\Z$-NBC basis, while $K_4^{(2)}$ fails at $k = 3$.
     \item \emph{Edge count $q_{\min} = 10$:} every simple graph with $q \le 9$ edges admits a unimodular $\Z$-NBC basis (certified across all $65$ non-isomorphic 2-connected simple graphs with $3 \le p \le 7, q \le 9$ plus $k \le 2$ blocks), while two 2-connected planar 7-vertex graphs $G_{7,10}^{(1)}$ ($0$ $h$-matches) and $\Prism^{(2)}$ ($24$ $h$-matches, all failing $\Q$-rank in degree $5$) fail at $q = 10$.
-    \item \emph{Vertex count $p_{\min} = 6$:} every simple graph on $p \le 5$ vertices admits a unimodular $\Z$-NBC basis (including $K_5$), while the 3-connected planar octahedron $K_{2,2,2}$ ($p=6, q=12, k=7$, $123$ $h$-matches all failing $\Q$-rank in degree $3$) fails at $p = 6$.
+    \item \emph{Vertex count $p_{\min} = 6$:} every simple graph on $p \le 5$ vertices admits a unimodular $\Z$-NBC basis (including $K_5$), while the 4-connected planar octahedron $K_{2,2,2}$ ($p=6, q=12, k=7$, $123$ $h$-matches all failing $\Q$-rank in degree $3$) fails at $p = 6$.
     \item \emph{3-connected named counterexamples:} the planar dual pair $(Q_3, K_{2,2,2})$, the self-dual planar wheel $W_6 \cong W_6^*$, the complete bipartite graph $K_{3,4}$ ($|L| \ge 119 > 115$, $0$ $h$-matches), and the cubic Wagner graph $M_8$ ($|L| \ge 144 > 140$, $0$ $h$-matches) all fail over every field $F$.
   \end{itemize}
-  Combining these graphs with Proposition~\ref{prop:block} yields connected simple planar counterexamples at every $p \ge 6$, every $q \ge 10$, and every $k \ge 3$ (Corollary~\ref{cor:all_pqk}).
+  Combining these graphs with Proposition~\ref{prop:block} yields connected simple planar counterexamples separately for every vertex count $p \ge 6$, every edge count $q \ge 10$, and every cycle rank $k \ge 3$ (Corollary~\ref{cor:all_pqk}).
 
-  \item \textbf{Failure of minor/series closure, characteristic-2 separation, and field-splitting without any universal ordering (Theorem~\ref{thm:char_and_monotone}).}
-  Subdividing edge $(4,6)$ of the minimal-edge counterexample $G_{7,10}^{(1)}$ restores a unimodular $\Z$-NBC basis, whereas subdividing edge $(1,2)$ preserves $0$ $h$-matches; contracting or deleting edges likewise flips existence in both directions. Along the subdivided triangular prism chain $\Prism^{(m)}$ ($m=1,\dots,5$), existence oscillates $\text{YES} \to \text{NO} \to \text{YES} \to \text{NO} \to \text{NO}$ over every field $F$. Moreover, $\Prism^{(1)}$ carries an explicit standard ordering with exact lattice indices $\Delta_2=\Delta_3=1$ and $\Delta_4=2$ (NBC basis if and only if $\charF(F) \ne 2$), and $\Prism^{(3)}$ admits an NBC basis over \emph{every} field $F$ via two complementary classes of orderings ($\Delta_6=3$, valid iff $\charF(F) \ne 3$; and $\Delta_6=4$, valid iff $\charF(F) \ne 2$), while admitting \emph{no} universal ($\Z$-unimodular) standard ordering valid over all fields simultaneously.
+  \item \textbf{Failure of series/contraction closure, characteristic-2 separation, and field-splitting without any universal ordering (Theorem~\ref{thm:char_and_monotone}).}
+  Subdividing edge $(4,6)$ of the minimal-edge counterexample $G_{7,10}^{(1)}$ restores a unimodular $\Z$-NBC basis, whereas subdividing edge $(1,2)$ preserves $0$ $h$-matches; contracting a subdivided edge of $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$ maps YES to NO (disproving contraction and minor closure), while deleting edge $(4,6)$ from $G_{7,10}^{(1)}$ maps NO to YES. Along the subdivided triangular prism chain $\Prism^{(m)}$ ($m=1,\dots,5$), existence oscillates $\text{YES} \to \text{NO} \to \text{YES} \to \text{NO} \to \text{NO}$ over every field $F$. Moreover, $\Prism^{(1)}$ carries an explicit standard ordering with exact lattice indices $\Delta_2=\Delta_3=1$ and $\Delta_4=2$ (NBC basis if and only if $\charF(F) \ne 2$), and $\Prism^{(3)}$ admits an NBC basis over \emph{every} field $F$ via two complementary classes of orderings ($\Delta_6=3$, valid iff $\charF(F) \ne 3$; and $\Delta_6=4$, valid iff $\charF(F) \ne 2$), while admitting \emph{no} universal ($\Z$-unimodular) standard ordering valid over all fields simultaneously.
 \end{enumerate}
 
 \section{Preliminaries, Orientation Invariance, and Block Factorization}\label{sec:prelim}
 
-We fix a connected loopless graph $G = (V, E)$ with $p = |V|$, $q = |E|$, and $k = q - p + 1$, and a standard ordering $e_1 < e_2 < \dots < e_q$ with spanning tree $T = \{e_{k+1}, \dots, e_q\}$ and chords $\{e_1, \dots, e_k\}$. For $1 \le i \le k$, let $C_i$ be the unique fundamental circuit of $e_i$ in $T \cup \{e_i\}$. For $k < j \le q$, let $D_j$ be the unique fundamental cocircuit (cut) of $e_j$ with respect to $T$; then $e_i \in D_j$ ($i \le k$) if and only if $e_j \in C_i$.
+We first fix a connected loopless graph $G = (V, E)$ with $p = |V|$, $q = |E|$, and $k = q - p + 1$, and a standard ordering $e_1 < e_2 < \dots < e_q$ with spanning tree $T = \{e_{k+1}, \dots, e_q\}$ and chords $\{e_1, \dots, e_k\}$. For a possibly disconnected loopless graph $G = G_1 \sqcup \dots \sqcup G_c$ with $c$ connected components, the exact same definitions apply componentwise (matching the matroid formulation of~\cite{ek:nbc}): a spanning tree is replaced by a spanning forest $T = T_1 \sqcup \dots \sqcup T_c$ of size $r = p - c$ and cycle rank $k = q - p + c$, with $R_F(G) \cong \bigotimes_{\ell=1}^{c} R_F(G_\ell)$ and $L(G) = \prod_{\ell=1}^{c} L(G_\ell)$. When $k = 0$ (any forest, including isolated vertices and $K_2$), we use the empty-variable convention $F[\varnothing]_0 = F$, $F[\varnothing]_d = 0$ for $d \ge 1$, $R_F(G) = F$, and $L(G) = \{1\}$. For $1 \le i \le k$, let $C_i$ be the unique fundamental circuit of $e_i$ in $T \cup \{e_i\}$. For $k < j \le q$, let $D_j$ be the unique fundamental cocircuit (cut) of $e_j$ with respect to $T$; then $e_i \in D_j$ ($i \le k$) if and only if $e_j \in C_i$.
 
 Choose an arbitrary orientation of each edge $e \in E(G)$ and an orientation of each fundamental cut $D_j$ ($j > k$, directed from one component of $T \setminus \{e_j\}$ to the other so that $e_j$ has sign $+1$ in $D_j$). Following Brown~\cite{bro:cpo} and Brown and Sagan~\cite[Section~6.1]{bs:mbb}, define
 \[
 \theta_j = x_j + \sum_{e_i \in D_j \setminus \{e_j\}} \sigma_{j,i} x_i \in F[x_1, \dots, x_q] \qquad (k < j \le q),
 \]
-where $\sigma_{j,i} \in \{+1, -1\}$ is $+1$ if $e_i$ agrees with the cut orientation of $D_j$ and $-1$ otherwise. Eliminating $x_j = -\sum_{e_i \in D_j \setminus \{e_j\}} \sigma_{j,i} x_i$ in $R_F(G)$ maps $x^{\overline{C}}$ to a homogeneous polynomial $p_{\overline{C}}(\mathbf{y}) \in F[\mathbf{y}]$ of degree $|\overline{C}| = |C| - 1$ in $\mathbf{y} = (x_1, \dots, x_k)$, and yields the graded $F$-algebra isomorphism $R_F(G) \cong F[\mathbf{y}] / J_F(G)$ where $J_F(G) = \langle p_{\overline{C}} : C \in \mathcal{C}(G) \rangle$.
+where $\sigma_{j,i} \in \{+1, -1\}$ is $+1$ if $e_i$ agrees with the cut orientation of $D_j$ and $-1$ otherwise. If $e_j \in T$ is a bridge, then $D_j = \{e_j\}$ and $\theta_j = x_j$; since no bridge belongs to any circuit of $G$, $x_j$ never occurs in any broken-circuit monomial $x^{\overline{C}}$. Eliminating $x_j = -\sum_{e_i \in D_j \setminus \{e_j\}} \sigma_{j,i} x_i$ in $R_F(G)$ maps $x^{\overline{C}}$ to a homogeneous polynomial $p_{\overline{C}}(\mathbf{y}) \in F[\mathbf{y}]$ of degree $|\overline{C}| = |C| - 1$ in $\mathbf{y} = (x_1, \dots, x_k)$, and yields the graded $F$-algebra isomorphism $R_F(G) \cong F[\mathbf{y}] / J_F(G)$ where $J_F(G) = \langle p_{\overline{C}} : C \in \mathcal{C}(G) \rangle$.
 
-To define Brown and Sagan's candidate monomial set $L(G)$, set
+To define Brown and Sagan's candidate monomial set $L(G)$, set for every edge $e_j$ that is either a chord ($1 \le j \le k$) or a non-bridge tree edge ($k < j \le q$ with $D_j \setminus \{e_j\} \ne \varnothing$, equivalently lying in at least one circuit of $G$):
 \begin{equation}\label{eq:di}
 d_j = \begin{cases}
 j & \text{if } 1 \le j \le k, \\
-\min \{ i \in \{1, \dots, k\} : e_i \in D_j \} & \text{if } k < j \le q,
+\min \{ i \in \{1, \dots, k\} : e_i \in D_j \} & \text{if } k < j \le q \text{ and } D_j \setminus \{e_j\} \ne \varnothing,
 \end{cases}
 \end{equation}
-and assign to each circuit $C \in \mathcal{C}(G)$ the monomial
+and assign to each circuit $C \in \mathcal{C}(G)$ (which contains no bridges, so $d_j$ is well defined for every $e_j \in \overline{C}$) the monomial
 \begin{equation}\label{eq:mC}
 m_{\overline{C}} = \begin{cases}
 x_i^{|C_i| - 1} & \text{if } C = C_i \text{ is fundamental } (1 \le i \le k), \\
@@ -134,7 +134,7 @@ Let $G$ be a connected loopless graph with a fixed standard ordering $e_1 < \dot
   \item For every field $F$, whether $L(G)$ is a basis of $R_F(G)$ is independent of all choices of edge orientations and cocircuit orientations, and depends only on $(G, e_1 < \dots < e_q, \charF(F))$.
   \item Suppose $|L(G)_d| = h_d(G)$ for all $d \ge 0$. For each $d \ge 1$, let $M_{\Z,d}$ be the $r_d \times m_d$ integer matrix whose rows give the coefficients of all degree-$d$ multiples $u \cdot p_{\overline{C}}$ ($C \in \mathcal{C}(G)$, $u \in \Mon_{d-|\overline{C}|}(k)$) restricted to the $m_d = \binom{k+d-1}{d} - h_d(G)$ complementary monomials $\Mon_d(k) \setminus L(G)_d$. (For simple graphs, every circuit has $|C| \ge 3$, so $m_1 = 0$ and only $d \ge 2$ is nontrivial.) Then $L(G)$ is a basis of $R_F(G)$ if and only if $\rank_F(M_{\Z,d}) = m_d$ for every $d \ge 1$.
   \item If $\rank_{\Q}(M_{\Z,d}) < m_d$ for some $d \ge 1$ (equivalently, there exists a nonzero primitive integer vector $w \in \Z^{m_d}$ with $M_{\Z,d} w = 0$), then $L(G)$ fails to be a basis of $R_F(G)$ over \emph{every} field $F$ of arbitrary characteristic.
-  \item If $\rank_{\Q}(M_{\Z,d}) = m_d$ for all $d \ge 1$, let $\Delta_d = [\Z^{m_d} : \operatorname{rowspan}_{\Z}(M_{\Z,d})] \in \Z_{>0}$ be the determinant of the column Hermite normal form of $M_{\Z,d}^{\mathsf{T}}$ (with $\Delta_d = 1$ when $m_d = 0$). Then $L(G)$ is a basis of $R_F(G)$ if and only if $\charF(F) \nmid \prod_{d \ge 1} \Delta_d$. In particular, $\Delta_d = 1$ for all $d \ge 1$ (witnessed by integer matrices $B_d$ with $B_d M_{\Z,d} = I_{m_d}$) certifies a universal NBC basis valid over every field $F$.
+  \item If $\rank_{\Q}(M_{\Z,d}) = m_d$ for all $d \ge 1$, let $D = \max\{d \ge 0 : h_d(G) > 0\}$ and let $\Delta_d = [\Z^{m_d} : \operatorname{rowspan}_{\Z}(M_{\Z,d})] \in \Z_{>0}$ be the exact lattice index (equivalently, the determinant of the square nonzero column Hermite normal form of $M_{\Z,d}^{\mathsf{T}}$, with $\Delta_d = 1$ when $m_d = 0$). Then $\Delta_d = 1$ for every $d > D$, and $L(G)$ is a basis of $R_F(G)$ if and only if $\charF(F) \nmid \prod_{d=1}^{D} \Delta_d$. Furthermore, an exact lattice index $\Delta_d$ is certified over $\Z$ by a lower-triangular $m_d \times m_d$ integer matrix $H_d$ with positive diagonal entries together with integer matrices $U_d \in \Z^{m_d \times r_d}$ and $Q_d \in \Z^{r_d \times m_d}$ satisfying $U_d M_{\Z,d} = H_d$ and $Q_d H_d = M_{\Z,d}$, in which case $\Delta_d = \det(H_d) = \prod_{j=1}^{m_d} (H_d)_{jj}$. In particular, $\Delta_d = 1$ for all $1 \le d \le D$ (witnessed by integer matrices $B_d$ with $B_d M_{\Z,d} = I_{m_d}$) certifies a universal unimodular $\Z$-NBC basis valid over every field $F$.
 \end{enumerate}
 \end{proposition}
 
@@ -145,41 +145,41 @@ Let $G$ be a connected loopless graph with a fixed standard ordering $e_1 < \dot
 
 (c) If $M_{\Z,d} w = 0$ with $w \in \Z^{m_d}$ primitive ($\gcd(w_1, \dots, w_{m_d}) = 1$), then $w$ is nonzero over $\Q$ and its reduction modulo any prime $p$ is nonzero in $\F_p^{m_d}$ while satisfying $M_{\Z,d} w \equiv 0 \pmod{p}$. Hence $\rank_F(M_{\Z,d}) \le m_d - 1 < m_d$ over every field $F$.
 
-(d) By the Smith normal form over $\Z$, there exist $U \in \mathrm{GL}_{r_d}(\Z)$ and $V \in \mathrm{GL}_{m_d}(\Z)$ such that $U M_{\Z,d} V = \operatorname{diag}(\delta_1, \dots, \delta_{m_d})$ (padded with zero rows) with positive integers $\delta_1 \mid \dots \mid \delta_{m_d}$ whose product equals the lattice index $\Delta_d$. Since $U$ and $V$ remain invertible modulo every prime $p$, $\rank_{\F_p}(M_{\Z,d}) = m_d$ if and only if $p \nmid \delta_i$ for all $i$, equivalently $p \nmid \Delta_d$. Over $\charF(F) = 0$, $\rank_F(M_{\Z,d}) = m_d$ always holds. Finally, $B_d M_{\Z,d} = \Delta_d I_{m_d}$ over $\Z$ implies $\Delta_d \Z^{m_d} \subseteq \operatorname{rowspan}_{\Z}(M_{\Z,d})$, so $B_d M_{\Z,d} = I_{m_d}$ forces $\Delta_d = 1$.
+(d) For every degree $d > D$, the $h$-match gives $L(G)_d = \varnothing$ and $(R_F(G))_d = 0$, so $J_F(G)_d = F[\mathbf{y}]_d$ over every prime field $\F_p$. Hence $\rank_{\F_p}(M_{\Z,d}) = m_d = \binom{k+d-1}{d}$ for every prime $p$, forcing $\Delta_d = 1$ for all $d > D$. By the Smith normal form over $\Z$, there exist $P \in \mathrm{GL}_{r_d}(\Z)$ and $V \in \mathrm{GL}_{m_d}(\Z)$ such that $P M_{\Z,d} V = \operatorname{diag}(\delta_1, \dots, \delta_{m_d})$ (padded with zero rows) with positive integers $\delta_1 \mid \dots \mid \delta_{m_d}$ whose product equals $\Delta_d$. Since $P$ and $V$ remain invertible modulo every prime $p$, $\rank_{\F_p}(M_{\Z,d}) = m_d$ if and only if $p \nmid \delta_i$ for all $i$, equivalently $p \nmid \Delta_d$; over $\charF(F) = 0$, $\rank_F(M_{\Z,d}) = m_d$ always holds. For the two-sided HNF certificate, $U_d M_{\Z,d} = H_d$ implies $\operatorname{rowspan}_{\Z}(H_d) \subseteq \operatorname{rowspan}_{\Z}(M_{\Z,d})$ and $Q_d H_d = M_{\Z,d}$ implies $\operatorname{rowspan}_{\Z}(M_{\Z,d}) \subseteq \operatorname{rowspan}_{\Z}(H_d)$; thus $\operatorname{rowspan}_{\Z}(M_{\Z,d}) = \operatorname{rowspan}_{\Z}(H_d)$, so $\Delta_d = [\Z^{m_d} : \operatorname{rowspan}_{\Z}(H_d)] = \det(H_d) = \prod_{j=1}^{m_d} (H_d)_{jj}$ exactly. Finally, $B_d M_{\Z,d} = I_{m_d}$ gives $\operatorname{rowspan}_{\Z}(M_{\Z,d}) = \Z^{m_d}$, hence $\Delta_d = 1$.
 \end{proof}
 
-\begin{proposition}[Block factorization]\label{prop:block}
-Let $G$ be a connected loopless graph with 2-connected blocks $B_1, \dots, B_b$. For any field $F$, $G$ admits an NBC basis over $F$ if and only if every block $B_t$ ($1 \le t \le b$) admits an NBC basis over $F$. The same equivalence holds for the doubly-ordered variant.
+\begin{proposition}[Block and component factorization]\label{prop:block}
+Let $G$ be a finite loopless graph with blocks $B_1, \dots, B_b$ (meaning all maximal 2-connected subgraphs together with all bridge subgraphs $K_2$ across all connected components of $G$; isolated vertices contribute trivial factors $R_F = F$, $L = \{1\}$). For any field $F$, $G$ admits an NBC basis over $F$ if and only if every block $B_t$ ($1 \le t \le b$) admits an NBC basis over $F$. The same equivalence holds for unimodular $\Z$-NBC bases and for the doubly-ordered variant.
 \end{proposition}
 
 \begin{proof}
-Because every circuit of $G$ lies in a unique block $B_t$, a subset $T \subseteq E(G)$ is a spanning tree of $G$ if and only if $T_t = T \cap E(B_t)$ is a spanning tree of $B_t$ for each $t$. Thus every standard ordering of $E(G)$ restricts to a standard ordering of each $E(B_t)$, and conversely any tuple of standard orderings on $B_1, \dots, B_b$ can be interleaved (placing all chords before all tree edges) into a standard ordering of $E(G)$ inducing the given orderings on each block.
+Because every circuit of $G$ lies in a unique block $B_t$, a subset $T \subseteq E(G)$ is a spanning forest of $G$ (a spanning tree when $G$ is connected) if and only if $T_t = T \cap E(B_t)$ is a spanning tree of $B_t$ for each $t$ (for a bridge block $B_t = K_2$, $T_t = E(B_t)$ has $k_t = 0$ chords). Thus every standard ordering of $E(G)$ restricts to a standard ordering of each $E(B_t)$, and conversely any tuple of standard orderings on $B_1, \dots, B_b$ can be interleaved (placing all chords before all forest edges) into a standard ordering of $E(G)$ inducing the given orderings on each block.
 
-For each $e \in T_t$, its fundamental cocircuit $D_e$ lies entirely within $E(B_t)$. Partitioning the chord variables as $\mathbf{y} = (\mathbf{y}^{(1)}, \dots, \mathbf{y}^{(b)})$, every polynomial $p_{\overline{C}}$ for $C \in \mathcal{C}(B_t)$ lies in $F[\mathbf{y}^{(t)}]$ and every generator $m_{\overline{C}}$ involves only variables from $\mathbf{y}^{(t)}$. Hence
+For each $e \in T_t$, its fundamental cocircuit $D_e$ lies entirely within $E(B_t)$. Extending the block tensor decomposition of $F[\NBC(G)]$ recorded in Brown and Sagan~\cite[eq.~(3)]{bs:mbb} to the quotient and to $L(G)$, partition the chord variables as $\mathbf{y} = (\mathbf{y}^{(1)}, \dots, \mathbf{y}^{(b)})$; every polynomial $p_{\overline{C}}$ for $C \in \mathcal{C}(B_t)$ lies in $\Z[\mathbf{y}^{(t)}]$ and every generator $m_{\overline{C}}$ involves only variables from $\mathbf{y}^{(t)}$. Hence
 \[
 R_F(G) \cong \bigotimes_{t=1}^{b} R_F(B_t)
 \qquad\text{and}\qquad
 L(G) = \prod_{t=1}^{b} L(B_t)
 \]
-under the canonical identification $\Mon(k) = \prod_{t=1}^{b} \Mon(k_t)$. If each $L(B_t)$ is an $F$-basis of $R_F(B_t)$, then their tensor product $L(G)$ is an $F$-basis of $\bigotimes_{t=1}^{b} R_F(B_t) \cong R_F(G)$. Conversely, suppose $L(G)$ is a basis of $R_F(G)$. Since every $R_F(B_t)$ is nonzero (containing $1$), each $L(B_t)$ is nonempty; fixing any elements $u_s \in L(B_s)$ for $s \ne t$, the linear independence of $L(G)$ implies that $L(B_t) \otimes \bigotimes_{s \ne t} \{u_s\}$ is linearly independent in $R_F(G)$, hence $L(B_t)$ is linearly independent in $R_F(B_t)$ and $|L(B_t)| \le \dim_F R_F(B_t)$. Since $\prod_{t=1}^{b} |L(B_t)| = |L(G)| = \dim_F R_F(G) = \prod_{t=1}^{b} \dim_F R_F(B_t)$ with every factor positive, we obtain $|L(B_t)| = \dim_F R_F(B_t)$ for every $t$, so each $L(B_t)$ is a basis of $R_F(B_t)$. The identical argument applies when $\pi_{\mathrm{del}}$ and $\pi_{\mathrm{var}}$ are chosen independently.
+under $\Mon(k) = \prod_{t=1}^{b} \Mon(k_t)$, and identically $R_{\Z}(G) \cong \bigotimes_{t=1}^{b} R_{\Z}(B_t)$ over $\Z$, where $R_{\Z}(H) = \Z[\mathbf{y}] / J_{\Z}(H)$. If each $L(B_t)$ is an $F$-basis of $R_F(B_t)$ (respectively, a free $\Z$-basis of $R_{\Z}(B_t)$), then their tensor product $L(G)$ is an $F$-basis of $R_F(G)$ (respectively, a free $\Z$-basis of $R_{\Z}(G)$, i.e.\ unimodular). Conversely, suppose $L(G)$ is a basis of $R_F(G)$. Since every $R_F(B_t)$ is nonzero (containing $1$), each $L(B_t)$ is nonempty (containing $1$); fixing $1 \in L(B_s)$ for $s \ne t$, linear independence of $L(G)$ implies that $L(B_t)$ is linearly independent in $R_F(B_t)$, so $|L(B_t)| \le \dim_F R_F(B_t)$. Because $\prod_{t=1}^{b} |L(B_t)| = |L(G)|$ equals $\dim_F R_F(G) = \prod_{t=1}^{b} \dim_F R_F(B_t)$ with every factor positive, we obtain $|L(B_t)| = \dim_F R_F(B_t)$ for every $t$, so each $L(B_t)$ is a basis of $R_F(B_t)$ (and applying this simultaneously over $\Q$ and over every $\F_p$ shows that unimodularity of $L(G)$ implies unimodularity of every $L(B_t)$). The identical argument applies when $\pi_{\mathrm{del}}$ and $\pi_{\mathrm{var}}$ are chosen independently.
 \end{proof}
 
 \begin{lemma}[Unimodular $\Z$-NBC bases for cycle rank $k \le 2$]\label{lem:k_le_2}
-Every connected loopless graph $G$ of cycle rank $k \le 2$ admits a unimodular $\Z$-NBC basis, hence an NBC basis over every field $F$ of arbitrary characteristic.
+Every finite loopless graph $G$ whose blocks all have cycle rank $k_t \le 2$ (in particular, every loopless graph of total cycle rank $k \le 2$) admits a unimodular $\Z$-NBC basis, hence an NBC basis over every field $F$ of arbitrary characteristic.
 \end{lemma}
 
 \begin{proof}
-By Proposition~\ref{prop:block}, it suffices to treat a 2-connected loopless block $B$ with $k \le 2$. If $k = 0$, $B = K_2$ and $L(K_2) = \{1\}$ spans $R_F(K_2) = F$. If $k = 1$, $B = C_m$ ($m \ge 2$), $J_{\Z}(C_m) = \langle x_1^{m-1} \rangle$, and $L(C_m) = \{1, x_1, \dots, x_1^{m-2}\}$ is trivially a unimodular $\Z$-basis. If $k = 2$, $B$ is a generalized theta graph $\Theta(a,b,c)$ ($a,b,c \ge 1$) formed by three internally disjoint $u$-$v$ paths $P_A, P_B, P_C$ of lengths $a, b, c$. Choose a spanning tree $T$ omitting one edge $e_1 \in P_A$ and one edge $e_2 \in P_B$ (with $e_1 < e_2$ and all tree edges after $e_2$). Orienting $P_A, P_B, P_C$ consistently from $u$ to $v$ (Proposition~\ref{prop:orient}(a)), every tree edge on $P_A$ substitutes to $\pm x_1$, every tree edge on $P_B$ substitutes to $\pm x_2$, and every edge on $P_C$ substitutes to $\pm(x_1 + x_2)$. The three circuits of $\Theta(a,b,c)$ yield
+By Proposition~\ref{prop:block}, it suffices to treat a single loopless block $B$ with cycle rank $k \le 2$. If $k = 0$, $B = K_2$ and $L(K_2) = \{1\}$ is trivially a free $\Z$-basis of $R_{\Z}(K_2) = \Z$. If $k = 1$, $B = C_m$ ($m \ge 2$, including parallel 2-cycles), $J_{\Z}(C_m) = \langle x_1^{m-1} \rangle$, and $L(C_m) = \{1, x_1, \dots, x_1^{m-2}\}$ is a unimodular $\Z$-basis. If $k = 2$, $B$ has minimum degree at least $2$ and satisfies $\sum_{v \in V(B)} (\deg v - 2) = 2(q - p) = 2(k - 1) = 2$; since a single degree-4 vertex would be a cut-vertex of $B$, $B$ has exactly two vertices $u, v$ of degree $3$ and all remaining vertices of degree $2$, so $B$ is a generalized theta graph $\Theta(a,b,c)$ ($a,b,c \ge 1$, including three parallel edges $\Theta(1,1,1)$) formed by three internally disjoint $u$-$v$ paths $P_A, P_B, P_C$ of lengths $a, b, c$. Choose a spanning tree $T$ omitting one edge $e_1 \in P_A$ and one edge $e_2 \in P_B$ (with $e_1 < e_2$ and all tree edges after $e_2$). Orienting $P_A, P_B, P_C$ consistently from $u$ to $v$ (Proposition~\ref{prop:orient}(a)), every tree edge on $P_A$ substitutes to $\pm x_1$, every tree edge on $P_B$ substitutes to $\pm x_2$, and every edge on $P_C$ substitutes to $\pm(x_1 + x_2)$. The three circuits of $\Theta(a,b,c)$ yield
 \[
 J_{\Z}(\Theta(a,b,c)) = \bigl\langle x_1^{a-1}(x_1 + x_2)^c,\; x_2^{b-1}(x_1 + x_2)^c,\; x_1^{a-1} x_2^b \bigr\rangle
 \]
-and $L(\Theta(a,b,c)) = \Mon(2) \setminus U(x_1^{a+c-1}, x_2^{b+c-1}, x_1^{a-1} x_2^b)$. Its cardinality equals $(a+c-1)(b+c-1) - c(c-1) = ab + ac + bc - a - b - c + 1 = T_{\Theta(a,b,c)}(1,0) = \dim_F R_F(\Theta(a,b,c))$ (equivalently, graded $h$-match holds by counting degree-$d$ monomials). In any degree $d \ge 1$, every monomial $x_1^i x_2^j \in \Mon_d(2) \setminus L_d$ reduces modulo $J_{\Z}(\Theta(a,b,c))_d$ into $\operatorname{span}_{\Z} L_d$ by unit-leading-coefficient reductions:
+and $L(\Theta(a,b,c)) = \Mon(2) \setminus U(x_1^{a+c-1}, x_2^{b+c-1}, x_1^{a-1} x_2^b)$. Its total cardinality equals $(a+c-1)(b+c-1) - c(c-1) = ab + ac + bc - a - b - c + 1 = T_{\Theta(a,b,c)}(1,0) = \dim_{\Q} R_{\Q}(\Theta(a,b,c))$. In any degree $d \ge 1$, every monomial $x_1^i x_2^j \in \Mon_d(2) \setminus L_d$ reduces modulo $J_{\Z}(\Theta(a,b,c))_d$ into $\operatorname{span}_{\Z} L_d$ by unit-leading-coefficient reductions:
 \begin{enumerate}[label=(\roman*),leftmargin=2em,itemsep=1pt]
   \item if $i \ge a-1$ and $j \ge b$, then $x_1^i x_2^j$ is itself a multiple of $x_1^{a-1} x_2^b \in J_{\Z}$;
-  \item if $i \ge a+c-1$ and $j < b$, subtracting $x_1^{i-(a+c-1)} x_2^j \cdot x_1^{a-1}(x_1+x_2)^c$ replaces $x_1^i x_2^j$ by a $\Z$-linear combination of monomials of the same degree with strictly smaller $x_1$-exponent (repeating until either (i) applies or $i < a+c-1$, which lies in $L_d$);
-  \item if $j \ge b+c-1$ and $i < a-1$, subtracting $x_1^i x_2^{j-(b+c-1)} \cdot x_2^{b-1}(x_1+x_2)^c$ replaces $x_1^i x_2^j$ by a $\Z$-linear combination of monomials with strictly smaller $x_2$-exponent (repeating until either (i) applies or $j < b+c-1$, which lies in $L_d$).
+  \item if $i \ge a+c-1$ and $j < b$, subtracting $x_1^{i-(a+c-1)} x_2^j \cdot x_1^{a-1}(x_1+x_2)^c$ replaces $x_1^i x_2^j$ by a $\Z$-linear combination of degree-$d$ monomials whose $x_1$-exponents are strictly smaller than $i$ and at least $a-1$ (repeating until either (i) applies or $i < a+c-1$, which lies in $L_d$);
+  \item if $j \ge b+c-1$ and $i < a-1$, subtracting $x_1^i x_2^{j-(b+c-1)} \cdot x_2^{b-1}(x_1+x_2)^c$ replaces $x_1^i x_2^j$ by a $\Z$-linear combination of degree-$d$ monomials whose $x_2$-exponents are strictly smaller than $j$ and whose $x_1$-exponents are at most $i + c \le a + c - 2$ (so (ii) never re-triggers, and repeating terminates when either (i) applies or $j < b+c-1$, which lies in $L_d$).
 \end{enumerate}
-Hence $\operatorname{rowspan}_{\Z}(M_{\Z,d}) = \Z^{m_d}$ ($\Delta_d = 1$) for all $d \ge 1$, giving a unimodular $\Z$-NBC basis.
+Writing $\Theta = \Theta(a,b,c)$, we see that $L_d$ spans $R_{\Z}(\Theta)_d$ over $\Z$ in every degree $d \ge 0$, which implies $|L_d| \ge \dim_{\Q} R_{\Q}(\Theta)_d$ for all $d$. Since $\sum_d |L_d| = |L|$ equals $\dim_{\Q} R_{\Q}(\Theta) = \sum_d \dim_{\Q} R_{\Q}(\Theta)_d$, equality $|L_d| = h_d$ holds in every degree $d$ and $L_d$ is linearly independent over $\Q$, hence a free $\Z$-basis of $R_{\Z}(\Theta)_d$ ($\Delta_d = 1$ for all $d \ge 1$).
 \end{proof}
 
 \section{Analytic Disproof on All Uniform Planar Subdivisions \texorpdfstring{$K_4^{(s)}$}{K4(s)}}\label{sec:k4_uniform}
@@ -286,14 +286,14 @@ Subtracting~\eqref{eq:k4_unif_dim} gives $\Delta_{\mathrm{Star}}(s) = 2s^3 - 5s^
   hence $\Delta_{\mathrm{Path\text{-}C}}(s) = 7s^3 - 13s^2 + 7s - 1 = (s-1)(7s^2 - 6s + 1)$.
 \end{itemize}
 
-(c) Performing the identical exact 3D box-minus-ideal inclusion-exclusion across all $16 \times 6 \times 6 = 576$ triples $(T_0, \pi_{\mathrm{del}}, \pi_{\mathrm{var}})$ yields the $13$ cubic polynomials in Table~\ref{tab:k4_13}. Writing $s = t + 2$ ($t \ge 0$), every shifted polynomial $\Delta(t+2)$ and every shifted difference $(\Delta - \Delta_{\mathrm{Star}})(t+2)$ has all coefficients nonnegative, with $\Delta_{\mathrm{Star}}(t+2) = 2t^3 + 7t^2 + 8t + 3 \ge 3$. This entire 576-case symbolic calculation and semantic soundness bridge from literal box counting is formally proved for all $s \ge 2$ in \texttt{lean/BrownSaganNBC.lean} (\texttt{k4\_uniform\_all\_576\_double\_orderings\_fail}) and independently verified in \texttt{verify/verify\_zero\_float.py}.
+(c) Performing the identical exact 3D box-minus-ideal inclusion-exclusion across all $16 \times 6 \times 6 = 576$ triples $(T_0, \pi_{\mathrm{del}}, \pi_{\mathrm{var}})$ yields the $13$ cubic polynomials in Table~\ref{tab:k4_13}. Writing $s = t + 2$ ($t \ge 0$), every shifted polynomial $\Delta(t+2)$ and every shifted difference $(\Delta - \Delta_{\mathrm{Star}})(t+2)$ has all coefficients nonnegative, with $\Delta_{\mathrm{Star}}(t+2) = 2t^3 + 7t^2 + 8t + 3 \ge 3$. The encoded 576-case symbolic calculation, 15-partition Tutte evaluation, and soundness bridge to literal 3D box counting are formally proved for all $s \ge 2$ in \texttt{BrownSaganNBC.lean} (\texttt{k4\_uniform\_all\_576\_double\_orderings\_fail}) and independently cross-checked in \texttt{verify\_zero\_float.py}; Lemma~\ref{lem:k4_dim} and part~(a) above supply the analytic bridge from $K_4^{(s)}$ to those encodings.
 
 (d) Because $|L(K_4^{(s)})| > \dim_F R_F(K_4^{(s)})$ for every standard single or double ordering, $L(K_4^{(s)})$ cannot be a basis of $R_F(K_4^{(s)})$ over any field $F$.
 \end{proof}
 
 \begin{table}[t]
 \centering
-\caption{Complete classification of all $576$ double-ordering gap polynomials $\Delta(s) = |L(K_4^{(s)})| - \dim_F R_F(K_4^{(s)})$ ($s \ge 2$). Single-ordering counts ($96$ total) are shown alongside total double-ordering counts ($576$ total). Shifted coefficients list $(a_3, a_2, a_1, a_0)$ in $\Delta(t+2) = a_3 t^3 + a_2 t^2 + a_1 t + a_0$ ($t = s - 2 \ge 0$).}
+\caption{Complete classification of all $576$ double-ordering gap polynomials $\Delta(s) = |L(K_4^{(s)})| - \dim_F R_F(K_4^{(s)})$ ($s \ge 2$). Single-ordering counts ($96$ total) are shown alongside total double-ordering counts ($576$ total). Shifted coefficients list $(a_3, a_2, a_1, a_0)$ in $\Delta(t+2) = a_3 t^3 + a_2 t^2 + a_1 t + a_0$ ($t = s - 2 \ge 0$). At $s=2$, rows~8 and~9 coincide numerically at $\Delta(2)=17$ ($13$ distinct polynomials, $12$ distinct values at $s=2$).}
 \label{tab:k4_13}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
@@ -343,7 +343,7 @@ Let $F$ be any field of arbitrary characteristic.
 \end{theorem}
 
 \begin{proof}
-(a) and (b) Applying Lemma~\ref{lem:k4_dim} to $\mathbf{a}^{(r)}(s)$ for each residue class $r \in \{0,\dots,5\}$ yields the six exact cubic dimension polynomials in Table~\ref{tab:k4_bal}. By the same tree-collapse argument as Theorem~\ref{thm:k4_uniform}(a), every standard ordering of $K_4^{\mathrm{bal}}(p)$ reduces to one of the $96$ single-ordering classes (or $576$ double-ordering classes) of $K_4$. Running the exact 3D symbolic inclusion-exclusion compiler on each residue class produces the cubic gap polynomials summarized in Table~\ref{tab:k4_bal}. Shifting to $t = s - 2 \ge 0$, every single-ordering gap polynomial across all $6 \times 96 = 576$ cases has all coefficients nonnegative and constant term $\ge 2$; shifting to $t = s - 3 \ge 0$, every double-ordering gap polynomial across all $6 \times 576 = 3456$ cases has all coefficients nonnegative and constant term $\ge 15$, while for $r \in \{0, 2, 5\}$ ($p = 10, 12, 15$) every double-ordering gap polynomial is already strictly positive at $s = 2$ (minimum gaps $3, 3, 6$). Both (a) and (b) are formally proved for all $p$ in \texttt{BrownSaganNBC.lean} via \texttt{k4\_balanced\_all\_p\_ge\_10\_single\_fail} and \texttt{k4\_balanced\_double\_fail\_ge\_15}, and independently verified in \texttt{verify\_zero\_float.py}.
+(a) and (b) Applying Lemma~\ref{lem:k4_dim} to $\mathbf{a}^{(r)}(s)$ for each residue class $r \in \{0,\dots,5\}$ yields the six exact cubic dimension polynomials in Table~\ref{tab:k4_bal}. By the same tree-collapse argument as Theorem~\ref{thm:k4_uniform}(a), every standard ordering of $K_4^{\mathrm{bal}}(p)$ reduces to one of the $96$ single-ordering classes (or $576$ double-ordering classes) of $K_4$. Running the exact 3D symbolic inclusion-exclusion compiler on each residue class produces the cubic gap polynomials summarized in Table~\ref{tab:k4_bal}. Shifting to $t = s - 2 \ge 0$, every single-ordering gap polynomial across all $6 \times 96 = 576$ cases has all coefficients nonnegative and constant term $\ge 2$; shifting to $t = s - 3 \ge 0$, every double-ordering gap polynomial across all $6 \times 576 = 3456$ cases has all coefficients nonnegative and constant term $\ge 15$, while for $r \in \{0, 2, 5\}$ ($p = 10, 12, 15$) every double-ordering gap polynomial is already strictly positive at $s = 2$ (minimum gaps $3, 3, 6$). The encoded symbolic-to-literal 3D inclusion-exclusion and 15-partition inequalities for (a) and (b) are formally proved for all $p$ in \texttt{BrownSaganNBC.lean} via \texttt{k4\_balanced\_all\_p\_ge\_10\_single\_fail} and \texttt{k4\_balanced\_double\_fail\_ge\_15}, and independently cross-checked in \texttt{verify\_zero\_float.py}; Lemma~\ref{lem:k4_dim} and Theorem~\ref{thm:k4_uniform}(a) supply the analytic bridge from $K_4^{\mathrm{bal}}(p)$ to those encodings.
 
 (c) Under the action of $\Aut(K_4) \cong S_4$ on $\{1,2\}^6$, the $63$ configurations with at least one entry equal to $1$ form $10$ isomorphism classes. For each of these $10$ representatives, the certificate file \texttt{positive\_unimodular\_certs.json} (in \texttt{certs/}) provides an explicit spanning tree $T$, chord ordering $\pi$, and integer matrices $B_d$ verified by \texttt{verify\_zero\_float.py} to satisfy $B_d M_{\Z,d} = I_{m_d}$ in every degree $d \ge 2$. By Proposition~\ref{prop:orient}(d), all $63$ proper subdivisions admit universal unimodular $\Z$-NBC bases, whereas $K_4^{(2)}$ fails by Theorem~\ref{thm:k4_uniform}.
 \end{proof}
@@ -377,17 +377,17 @@ $r$ & Vertex count $p$ & $\dim_F R_F(K_4^{\mathrm{bal}}(p))$ & Single polys & $\
 
 \section{Exact Sharp Minimality Thresholds and 3-Connected Named Counterexamples}\label{sec:thresholds}
 
-We now establish exact sharp thresholds for all three fundamental graph invariants ($k$, $q$, $p$) simultaneously over every field $F$, together with a gallery of 3-connected named counterexamples (Figure~\ref{fig:gallery} and Table~\ref{tab:counterexamples}).
+We now establish exact sharp thresholds for all three fundamental graph invariants ($k$, $q$, $p$) simultaneously over every field $F$, together with a gallery of 3-connected named counterexamples (Figure~\ref{fig:gallery} and Table~\ref{tab:counterexamples}). Throughout, a \emph{tree-orbit chord ordering} (or \emph{orbit-ordering}) means a spanning-tree representative modulo $\Aut(G)$ paired with one of the $k!$ permutations of its chords.
 
 \begin{theorem}[Sharp thresholds $k_{\min}=3$, $q_{\min}=10$, $p_{\min}=6$ and 3-connected counterexamples]\label{thm:thresholds}
 Let $F$ be any field of arbitrary characteristic.
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
-  \item \textbf{Sharp cycle rank $k_{\min} = 3$:} Every loopless connected graph of cycle rank $k \le 2$ admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$), while $K_4^{(2)}$ ($p=10, q=12, k=3$, 2-connected planar) admits no NBC basis over $F$.
-  \item \textbf{Sharp edge count $q_{\min} = 10$:} Every simple graph with $q \le 9$ edges admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$). At $q = 10$, two 2-connected planar 7-vertex graphs fail over every field $F$: $G_{7,10}^{(1)}$ ($k=4$, $\dim_F R_F = 34$, $0$ $h$-matches across all standard orderings) and $\Prism^{(2)}$ ($k=4$, $\dim_F R_F = 38$, $24$ $h$-matching orbit-orderings, all failing $\Q$-rank in degree $5$).
-  \item \textbf{Sharp vertex count $p_{\min} = 6$:} Every simple graph on $p \le 5$ vertices admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$). At $p = 6$, the 3-connected planar octahedron $K_{2,2,2} = Q_3^*$ ($q=12, k=7$, $\dim_F R_F = 64$, $123$ $h$-matching orbit-orderings, all failing $\Q$-rank in degree $3$) fails over every field $F$.
+  \item \textbf{Sharp cycle rank $k_{\min} = 3$:} Every finite loopless graph of cycle rank $k \le 2$ admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$), while $K_4^{(2)}$ ($p=10, q=12, k=3$, 2-connected planar) admits no NBC basis over $F$.
+  \item \textbf{Sharp edge count $q_{\min} = 10$:} Every finite simple graph (connected or disconnected) with $q \le 9$ edges admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$). At $q = 10$, two 2-connected planar 7-vertex graphs fail over every field $F$: $G_{7,10}^{(1)}$ ($k=4$, $\dim_F R_F = 34$, $0$ $h$-matches across all standard orderings) and $\Prism^{(2)}$ ($k=4$, $\dim_F R_F = 38$, $24$ $h$-matching orbit-orderings, all failing $\Q$-rank in degree $5$).
+  \item \textbf{Sharp vertex count $p_{\min} = 6$:} Every finite simple graph (connected or disconnected) on $p \le 5$ vertices admits a unimodular $\Z$-NBC basis (hence an NBC basis over $F$). At $p = 6$, the 4-connected (hence 3-connected) planar octahedron $K_{2,2,2} = Q_3^*$ ($q=12, k=7$, $\dim_F R_F = 64$, $123$ $h$-matching orbit-orderings, all failing $\Q$-rank in degree $3$) fails over every field $F$.
   \item \textbf{3-connected named counterexamples:} Over every field $F$, none of the following 3-connected graphs admits an NBC basis:
   \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
-    \item the 3-cube $Q_3 = K_{2,2,2}^*$ ($p=8, q=12, k=5$, planar dual of $K_{2,2,2}$, $\dim_F R_F = 133$, only $2$ $h$-matching orbit-orderings, both failing $\Q$-rank $122 < 126$ in degree $5$);
+    \item the 3-cube $Q_3 = K_{2,2,2}^*$ ($p=8, q=12, k=5$, planar dual of $K_{2,2,2}$, $\dim_F R_F = 133$, only $2$ $h$-matching orbit-orderings, both failing projected $\Q$-rank $90 < 94$ in degree $5$, where $m_5 = \binom{9}{5} - 32 = 94$, corresponding to $122 < 126$ in the full monomial basis);
     \item the self-dual planar wheel $W_6 \cong W_6^*$ ($p=7, q=12, k=6$, $\dim_F R_F = 62$, $208$ $h$-matching orbit-orderings, all failing $\Q$-rank: $137$ in degree $3$, $55$ in degree $4$, $16$ in degree $5$);
     \item the complete bipartite graph $K_{3,4}$ ($p=7, q=12, k=6$, only $7$ spanning-tree orbits, $\dim_F R_F = 115$, $|L(K_{3,4})| \ge 119$ across all standard orderings, $0$ $h$-matches);
     \item the cubic Wagner graph $M_8$ ($p=8, q=12, k=5$, $\dim_F R_F = 140$, $|L(M_8)| \ge 144$, $0$ $h$-matches).
@@ -407,12 +407,18 @@ For $G_{7,10}^{(1)}$ and $\Prism^{(2)}$ (explicit edge lists in Appendix~\ref{ap
 (d) Using \texttt{verify\_zero\_float.py}, the same Kirchhoff-verified symmetry-reduced exhaustive check establishes $0$ $h$-matches for $K_{3,4}$ ($\tau=432$, $7$ orbits, $\min|L|=119 > 115$) and $M_8$ ($\tau=392$, $31$ orbits, $\min|L|=144 > 140$), and certifies primitive integer kernel vectors $M_{\Z,d} w = 0$ for all $2$ $h$-matches of $Q_3$ ($d=5$) and all $208$ $h$-matches of $W_6$ ($d \in \{3,4,5\}$).
 \end{proof}
 
-\begin{corollary}[Connected planar counterexamples at every $(p, q, k)$ above threshold]\label{cor:all_pqk}
-For every integer $p \ge 6$, every integer $q \ge 10$, and every integer $k \ge 3$, there exists a connected simple planar graph (whose matroid is both graphic and cographic) with that parameter value that admits no NBC basis over any field $F$.
+\begin{corollary}[Connected planar counterexamples for every $p \ge 6$, every $q \ge 10$, and every $k \ge 3$]\label{cor:all_pqk}
+The following three separate single-parameter existence statements hold (each producing a connected simple planar graph whose matroid is both graphic and cographic and which admits no NBC basis over any field $F$):
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=1pt]
+  \item for every integer $p \ge 6$, there exists such a graph $G_p$ on $p$ vertices;
+  \item for every integer $q \ge 10$, there exists such a graph $H_q$ with $q$ edges;
+  \item for every integer $k \ge 3$, there exists such a graph $J_k$ of cycle rank $k$.
+\end{enumerate}
+(These are separate single-parameter statements rather than simultaneous assertions for arbitrary triples $(p, q, k)$.)
 \end{corollary}
 
 \begin{proof}
-By Proposition~\ref{prop:block}, attaching $m \ge 0$ bridges $K_2$ or $t \ge 0$ triangles $C_3$ at cut-vertices to a planar counterexample preserves planarity and non-existence of an NBC basis over every field $F$. Attaching bridges to $K_{2,2,2}$ ($p=6$) covers every $p \ge 6$; attaching bridges to $G_{7,10}^{(1)}$ ($q=10$) covers every $q \ge 10$; and attaching $k-3$ triangles to $K_4^{(2)}$ ($k=3$) covers every $k \ge 3$.
+By Proposition~\ref{prop:block}, attaching $m \ge 0$ bridge blocks $K_2$ or $t \ge 0$ triangles $C_3$ at cut-vertices to a planar counterexample preserves planarity and non-existence of an NBC basis over every field $F$. Attaching $p - 6$ bridges to $K_{2,2,2}$ ($p=6$) yields (a); attaching $q - 10$ bridges to $G_{7,10}^{(1)}$ ($q=10$) yields (b); and attaching $k - 3$ triangles to $K_4^{(2)}$ ($k=3$) yields (c).
 \end{proof}
 
 \begin{figure}[t]
@@ -430,13 +436,13 @@ By Proposition~\ref{prop:block}, attaching $m \ge 0$ bridges $K_2$ or $t \ge 0$ 
 \setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{lccccrrrcl}
 \toprule
-Graph $G$ & Planar & Conn. & $(p, q, k)$ & $\tau(G)$ & Orbits & $\dim_F R_F$ & $h$-matches & Obstruction (all fields $F$) \\
+Graph $G$ & Planar & $\kappa(G)$ & $(p, q, k)$ & $\tau(G)$ & Orbits & $\dim_F R_F$ & $h$-matches & Obstruction (all fields $F$) \\
 \midrule
-$K_4^{(2)}$ & Yes & 2 & $(10,12,3)$ & 128 & 2 (types) & 79 & 0 & $|L| \ge 82 > 79$ (Theorem~\ref{thm:k4_uniform}) \\
+$K_4^{(2)}$ & Yes & 2 & $(10,12,3)$ & 128 & 6 (2 types) & 79 & 0 & $|L| \ge 82 > 79$ (Theorem~\ref{thm:k4_uniform}) \\
 $G_{7,10}^{(1)}$ & Yes & 2 & $(7,10,4)$ & 96 & 30 & 34 & 0 & $0$ $h$-matches (char-free) \\
 $\Prism^{(2)}$ & Yes & 2 & $(7,10,4)$ & 105 & 29 & 38 & 24 & all 24 fail $\Z$-kernel, deg 5 \\
-$K_{2,2,2}=Q_3^*$ & Yes & 3 & $(6,12,7)$ & 384 & 11 & 64 & 123 & all 123 fail $\Z$-kernel, deg 3 \\
-$Q_3=K_{2,2,2}^*$ & Yes & 3 & $(8,12,5)$ & 384 & 11 & 133 & 2 & both fail $\Z$-kernel, deg 5 ($122 < 126$) \\
+$K_{2,2,2}=Q_3^*$ & Yes & 4 & $(6,12,7)$ & 384 & 11 & 64 & 123 & all 123 fail $\Z$-kernel, deg 3 \\
+$Q_3=K_{2,2,2}^*$ & Yes & 3 & $(8,12,5)$ & 384 & 11 & 133 & 2 & both fail $\Z$-kernel, deg 5 ($90 < 94$) \\
 $W_6 \cong W_6^*$ & Yes & 3 & $(7,12,6)$ & 320 & 33 & 62 & 208 & all 208 fail $\Z$-kernel, degs 3,4,5 \\
 $K_{3,4}$ & No & 3 & $(7,12,6)$ & 432 & 7 & 115 & 0 & $|L| \ge 119 > 115$ (char-free) \\
 $M_8$ & No & 3 & $(8,12,5)$ & 392 & 31 & 140 & 0 & $|L| \ge 144 > 140$ (char-free) \\
@@ -448,14 +454,14 @@ $M_8$ & No & 3 & $(8,12,5)$ & 392 & 31 & 140 & 0 & $|L| \ge 144 > 140$ (char-fre
 
 For $m \ge 1$, let $\Prism^{(m)}$ denote the 2-connected planar graph ($p = m + 5$, $q = m + 8$, $k = 4$) obtained from the triangular prism $\Prism^{(1)}$ (two disjoint triangles $(0,1,2)$ and $(3,4,5)$ joined by rungs $(0,3)$, $(1,4)$, $(2,5)$) by replacing rung $(2,5)$ with a path of length $m$.
 
-\begin{theorem}[Failure of minor/series closure, characteristic-2 separation, and field-splitting]\label{thm:char_and_monotone}
+\begin{theorem}[Failure of series/contraction closure, characteristic-2 separation, and field-splitting]\label{thm:char_and_monotone}
 \leavevmode
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
-  \item \textbf{Failure of closure under series extensions and minors:} Starting from the minimal-edge counterexample $G_{7,10}^{(1)}$ (no NBC basis over any field $F$):
+  \item \textbf{Failure of closure under series extensions and edge contractions (hence minors):} Starting from the minimal-edge counterexample $G_{7,10}^{(1)}$ (no NBC basis over any field $F$):
   \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
     \item subdividing edge $(4,6)$ produces a 2-connected planar graph $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$ ($p=8, q=11, k=4$) admitting a unimodular $\Z$-NBC basis (YES over every field $F$);
     \item subdividing edge $(1,2)$ produces a 2-connected planar graph $G_{7,10}^{(1)} \oplus_{(1,2)} P_2$ ($p=8, q=11, k=4$, $\tau=128$, $38$ orbits, $h=(1,4,8,11,12,8,2)$, $\dim_F R_F = 46$) with $0$ $h$-matches (NO over every field $F$);
-    \item contracting either subdivided edge of $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$ yields $G_{7,10}^{(1)}$ (YES $\to$ NO under contraction), and deleting edge $(4,6)$ from $G_{7,10}^{(1)}$ yields a 9-edge graph (NO $\to$ YES under deletion).
+    \item contracting either subdivided edge of $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$ yields $G_{7,10}^{(1)}$ (YES $\to$ NO under contraction, disproving closure under contractions and minors), while deleting edge $(4,6)$ from $G_{7,10}^{(1)}$ yields a 9-edge graph (NO $\to$ YES under deletion).
   \end{itemize}
   Furthermore, along the series-extension chain $\Prism^{(1)} \to \dots \to \Prism^{(5)}$, the existence of an NBC basis over every field $F$ oscillates as
   \begin{align*}
@@ -463,27 +469,27 @@ For $m \ge 1$, let $\Prism^{(m)}$ denote the 2-connected planar graph ($p = m + 
   &\to \Prism^{(4)}\ (\text{NO}) \to \Prism^{(5)}\ (\text{NO}).
   \end{align*}
   \item \textbf{Exact characteristic-2 separation on $\Prism^{(1)}$:} On $\Prism^{(1)}$ ($p=6$, $q=9$, $k=4$, $h=(1,4,8,9,4)$, $\dim_F R_F = 26$), the standard ordering with tree $T = \{(0,1),\allowbreak (1,2),\allowbreak (3,4),\allowbreak (5,3),\allowbreak (0,3)\}$ and chord order $((2,0),\allowbreak (1,4),\allowbreak (2,5),\allowbreak (4,5))$ satisfies $L(\Prism^{(1)}) = h(\Prism^{(1)})$ and has exact lattice indices $\Delta_2 = \Delta_3 = 1$ and $\Delta_4 = 2$. Consequently, for this standard ordering, $L(\Prism^{(1)})$ is a basis of $R_F(\Prism^{(1)})$ \emph{if and only if} $\charF(F) \ne 2$.
-  \item \textbf{Field-splitting without any universal ordering on $\Prism^{(3)}$:} On $\Prism^{(3)}$ ($p=8, q=11, k=4$, $\tau=135$, $38$ spanning-tree orbits, $h=(1,4,8,12,13,9,3)$, $\dim_F R_F = 50$), exhaustive symmetry-reduced search finds exactly $43$ $h$-matching orbit-orderings, partitioning cleanly into:
+  \item \textbf{Field-splitting without any universal ordering on $\Prism^{(3)}$:} On $\Prism^{(3)}$ ($p=8, q=11, k=4$, $\tau=135$, $38$ spanning-tree orbits, $h=(1,4,8,11,12,10,4)$, $\dim_F R_F = 50$), exhaustive symmetry-reduced search finds exactly $43$ $h$-matching orbit-orderings, partitioning cleanly into:
   \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
     \item $35$ orbit-orderings failing $\Q$-rank in degree $6$ (hence failing over every field $F$);
     \item $4$ orbit-orderings with $\Delta_2=\Delta_3=\Delta_4=\Delta_5=1$ and $\Delta_6 = 3$ (NBC basis if and only if $\charF(F) \ne 3$);
-    \item $4$ orbit-orderings with $\Delta_2=\Delta_3=\Delta_4=\Delta_5=1$ and $\Delta_6 = 4 = 2^2$ (NBC basis if and only if $\charF(F) \ne 2$).
+    \item $4$ orbit-orderings with $\Delta_2=\Delta_3=\Delta_4=\Delta_5=1$ and $\Delta_6 = 4 = 2^2$ (non-unit HNF diagonal $(2,2)$, NBC basis if and only if $\charF(F) \ne 2$).
   \end{itemize}
   Consequently, $\Prism^{(3)}$ admits an NBC basis over \emph{every} field $F$ of arbitrary characteristic, yet admits \emph{no} universal ($\Z$-unimodular) standard ordering valid over all fields simultaneously (indeed, no single standard ordering works over both $\F_2$ and $\F_3$).
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(a) For $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$, \texttt{certs/positive\_unimodular\_certs.json} provides an explicit unimodular certificate $B_d M_{\Z,d} = I_{m_d}$ verified in \texttt{verify/verify\_zero\_float.py}. For $G_{7,10}^{(1)} \oplus_{(1,2)} P_2$, Kirchhoff-checked exhaustive orbit search confirms $0$ $h$-matches. For $\Prism^{(1)}$, a unimodular basis is certified in \texttt{certs/positive\_unimodular\_certs.json}; for $\Prism^{(2)}$, $\Prism^{(4)}$ ($\tau=165$, $44$ orbits, $40$ $h$-matches all failing degree $7$), and $\Prism^{(5)}$ ($\tau=195$, $53$ orbits, $55$ $h$-matches all failing degree $8$), primitive integer kernel vectors $M_{\Z,d} w = 0$ are verified for every $h$-matching orbit-ordering in \texttt{verify/verify\_zero\_float.py}, certifying failure over every field $F$ by Proposition~\ref{prop:orient}(c). The status of $\Prism^{(3)}$ follows from (c).
+(a) For $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$, \texttt{certs/positive\_unimodular\_certs.json} provides an explicit unimodular certificate $B_d M_{\Z,d} = I_{m_d}$ verified in \texttt{verify\_zero\_float.py}. For $G_{7,10}^{(1)} \oplus_{(1,2)} P_2$, Kirchhoff-checked exhaustive orbit search confirms $0$ $h$-matches. For $\Prism^{(1)}$, a unimodular basis is certified in \texttt{positive\_unimodular\_certs.json}; for $\Prism^{(2)}$, $\Prism^{(4)}$ ($\tau=165$, $44$ orbits, $40$ $h$-matches all failing degree $7$), and $\Prism^{(5)}$ ($\tau=195$, $53$ orbits, $55$ $h$-matches all failing degree $8$), primitive integer kernel vectors $M_{\Z,d} w = 0$ are verified for every $h$-matching orbit-ordering in \texttt{verify\_zero\_float.py}, certifying failure over every field $F$ by Proposition~\ref{prop:orient}(c). The status of $\Prism^{(3)}$ follows from (c).
 
-(b) For the stated ordering of $\Prism^{(1)}$, \texttt{certs/characteristic\_certs.json} provides exact integer matrices $B_d$ satisfying $B_2 M_{\Z,2} = I_{m_2}$, $B_3 M_{\Z,3} = I_{m_3}$, and $B_4 M_{\Z,4} = 2 I_{m_4}$, together with a nonzero vector $w \in \F_2^{m_4}$ satisfying $M_{\Z,4} w \equiv 0 \pmod{2}$. By Proposition~\ref{prop:orient}(d), $B_d M_{\Z,d} = \Delta_d I_{m_d}$ guarantees full rank whenever $\charF(F) \nmid 2$, while $M_{\Z,4} w \equiv 0 \pmod{2}$ certifies rank deficiency in characteristic $2$.
+(b) For the stated ordering of $\Prism^{(1)}$, \texttt{characteristic\_certs.json} provides exact unimodular left-inverses $B_2 M_{\Z,2} = I_{m_2}$ and $B_3 M_{\Z,3} = I_{m_3}$ ($\Delta_2 = \Delta_3 = 1$), together with an exact two-sided HNF certificate $(H_4, U_4, Q_4)$ in degree $4$ ($m_4 = 31$) where $H_4 \in \Z^{31 \times 31}$ is lower-triangular with positive diagonal having a single non-unit entry $2$ (hence $\det(H_4) = 2$), verified in \texttt{verify\_zero\_float.py} to satisfy $U_4 M_{\Z,4} = H_4$ and $Q_4 H_4 = M_{\Z,4}$ over $\Z$ (alongside $B_4 M_{\Z,4} = 2 I_{31}$ and an explicit mod-$2$ kernel vector). By Proposition~\ref{prop:orient}(d), $\Delta_4 = \det(H_4) = 2$ exactly (and $\Delta_d = 1$ for $d > 4$), so $L(\Prism^{(1)})$ is a basis if and only if $\charF(F) \ne 2$.
 
-(c) For $\Prism^{(3)}$, \texttt{verify\_zero\_float.py} verifies via Kirchhoff's determinant that all $135$ spanning trees fall into $38$ orbits and exhaustively enumerates all $43$ $h$-matching orbit-orderings. Every one of the $35$ $\Q$-failing orderings is certified by a primitive integer kernel vector $M_{\Z,6} w = 0$; each of the $4$ orderings with $\Delta_6 = 3$ is certified by $B_d M_{\Z,d} = I_{m_d}$ ($d \le 5$), $B_6 M_{\Z,6} = 3 I_{m_6}$, and a nonzero mod-$3$ kernel vector $M_{\Z,6} w_3 \equiv 0 \pmod{3}$; and each of the $4$ orderings with $\Delta_6 = 4$ is certified by $B_d M_{\Z,d} = I_{m_d}$ ($d \le 5$), $B_6 M_{\Z,6} = 4 I_{m_6}$, and a nonzero mod-$2$ kernel vector $M_{\Z,6} w_2 \equiv 0 \pmod{2}$. Since no prime divides both $3$ and $4$, every field $F$ admits an NBC basis (take a $\Delta_6=3$ ordering if $\charF(F) \ne 3$, or a $\Delta_6=4$ ordering if $\charF(F) = 3$), whereas every valid ordering fails in either characteristic $2$ or characteristic $3$.
+(c) For $\Prism^{(3)}$, \texttt{verify\_zero\_float.py} verifies via Kirchhoff's determinant that all $135$ spanning trees fall into $38$ orbits and exhaustively enumerates all $43$ $h$-matching orbit-orderings for $h = (1,4,8,11,12,10,4)$. Every one of the $35$ $\Q$-failing orderings is certified by a primitive integer kernel vector $M_{\Z,6} w = 0$. For each of the $8$ full-rank orderings, degrees $d \le 5$ are certified unimodular by $B_d M_{\Z,d} = I_{m_d}$ ($\Delta_d = 1$, and $\Delta_d = 1$ for $d > 6$ by Proposition~\ref{prop:orient}(d)), while degree $6$ ($m_6 = 80$) is certified by an exact two-sided HNF triple $(H_6, U_6, Q_6)$ satisfying $U_6 M_{\Z,6} = H_6$ and $Q_6 H_6 = M_{\Z,6}$ over $\Z$: $4$ orderings have lower-triangular $H_6$ with unique non-unit diagonal entry $3$ (certifying $\Delta_6 = \det(H_6) = 3$ exactly, basis iff $\charF(F) \ne 3$), and $4$ orderings have lower-triangular $H_6$ with non-unit diagonal entries $(2, 2)$ (certifying $\Delta_6 = \det(H_6) = 4$ exactly, basis iff $\charF(F) \ne 2$; corroborated by exact mod-$2$ corank $2$ in \texttt{test\_nbc\_bases.py} and explicit mod-$2$/mod-$3$ kernels). Since no prime divides both $3$ and $4$, every field $F$ admits an NBC basis (take a $\Delta_6=3$ ordering if $\charF(F) \ne 3$, or a $\Delta_6=4$ ordering if $\charF(F) = 3$), whereas every valid ordering fails in either characteristic $2$ or characteristic $3$.
 \end{proof}
 
 \section{Conclusion}
 
-We have unconditionally disproved Brown and Sagan's Conjecture~6.2, Brown and Sagan's doubly-ordered variant, and both the graphic and cographic parts of Egilsson and Kubitzke's Conjecture~22 over every field $F$ of arbitrary characteristic. The planar uniform subdivisions $K_4^{(s)}$ ($s \ge 2$) and balanced subdivisions $K_4^{\mathrm{bal}}(p)$ ($p \ge 10$) provide elementary, hand-auditable, Lean-formalized counterexamples at the sharp minimum cycle rank $k_{\min} = 3$, complemented by exact sharp minimality thresholds $q_{\min} = 10$ and $p_{\min} = 6$, 3-connected planar and non-planar counterexamples ($K_{2,2,2}$, $Q_3$, $W_6$, $K_{3,4}$, $M_8$), non-monotonicity under series extensions and minors, characteristic-2 separation on $\Prism^{(1)}$, and characteristic field-splitting without any universal ordering on $\Prism^{(3)}$.
+We have unconditionally disproved Brown and Sagan's Conjecture~6.2, the doubly-ordered two-permutation variant, and both the graphic and cographic parts of Egilsson and Kubitzke's Conjecture~22 over every field $F$ of arbitrary characteristic. The planar uniform subdivisions $K_4^{(s)}$ ($s \ge 2$) and balanced subdivisions $K_4^{\mathrm{bal}}(p)$ ($p \ge 10$ for single orderings; $p \in \{10,12\} \cup [15,\infty)$ for double orderings) provide elementary, hand-auditable counterexamples at the sharp minimum cycle rank $k_{\min} = 3$, complemented by exact sharp minimality thresholds $q_{\min} = 10$ and $p_{\min} = 6$ for finite simple graphs, 3-connected planar and non-planar counterexamples ($K_{2,2,2}$, $Q_3$, $W_6$, $K_{3,4}$, $M_8$), non-closure under series extensions and edge contractions (hence minors), characteristic-2 separation on $\Prism^{(1)}$, and characteristic field-splitting without any universal ordering on $\Prism^{(3)}$.
 
 \appendix
 \section{Verification Architecture, Exact Certificates, and Reproducibility}\label{app:certs}
@@ -504,28 +510,62 @@ Table~\ref{tab:verification} maps every theorem in this paper to its exact verif
 \toprule
 Layer / Artifact & Toolchain & Exact verified scope \\
 \midrule
-\texttt{BrownSaganNBC.lean} \newline \texttt{AuditAxioms.lean} \newline (in \texttt{lean/}) & Lean~4.36.0 pure \texttt{Init}, \texttt{warningAsError = true}, \texttt{leanchecker} \texttt{--fresh} & General algebraic lemmas (product cardinality factorization, sign-flip invariance, primitive-kernel mod-$p$ obstruction, left-inverse mod-$p$ surjectivity); semantic 3D box-minus-ideal inclusion-exclusion (\texttt{ieCount\_eq\_countBoxMinus}); symbolic compiler soundness (\texttt{ieNPoly\_sound}); exact 15-partition Tutte formulas; unconditional all-$s \ge 2$ proof of Theorem~\ref{thm:k4_uniform} (all $576$ double orderings, exact $4$ single / $13$ double multiplicities); unconditional all-$p \ge 10$ single and $p \in \{10,12\} \cup [15,\infty)$ double proof of Theorem~\ref{thm:k4_balanced}(a,b); concrete $K_4^{(2)}$ check. Standard axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$ ($22/22$ exported theorems). \\
+\texttt{BrownSaganNBC.lean} \newline \texttt{AuditAxioms.lean} \newline (in \texttt{lean/}) & Lean~4.36.0 pure \texttt{Init}, \texttt{warningAsError = true}, \texttt{leanchecker} \texttt{--fresh} & Mechanized theorems (22/22 exported, standard axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$): core algebraic lemmas (product cardinality factorization, sign-flip involution, primitive-kernel mod-$p$ obstruction, left-inverse mod-$p$ surjectivity); semantic 3D box-minus-ideal inclusion-exclusion (\texttt{ieCount\_eq\_countBoxMinus}); symbolic compiler soundness (\texttt{ieNPoly\_sound}); exact 15-partition Tutte polynomial identity (\texttt{dimR\_K4\_partitions\_eq\_bal\_poly}); encoded all-$s \ge 2$ inequalities for all $576$ double orderings and exact $4$/$13$ multiplicities of $K_4^{(s)}$; encoded all-$p \ge 10$ single and $p \in \{10,12\} \cup [15,\infty)$ double inequalities for $K_4^{\mathrm{bal}}(p)$; concrete $K_4^{(2)}$ check. Analytic graph-to-encoding reductions (Lemma~\ref{lem:k4_dim}, Theorem~\ref{thm:k4_uniform}(a)), Propositions~\ref{prop:orient} and~\ref{prop:block}, Lemma~\ref{lem:k_le_2}, and Corollary~\ref{cor:all_pqk} are proved in the manuscript. \\
 \midrule
-\texttt{verify\_zero\_float.py} \newline (in \texttt{verify/}) & Pure Python stdlib (\texttt{int}-only), AST $(0,0,0)$ & Self-AST zero-float audit; symbolic $K_4^{(s)}$ and $K_4^{\mathrm{bal}}(p)$ cross-check; Kirchhoff Bareiss Matrix-Tree check + exhaustive symmetry-reduced $h$-match search for $G_{7,10}^{(1)}$, $G_{7,10}^{(1)} \oplus_{(1,2)} P_2$, $K_{3,4}$, $M_8$; primitive integer kernel checks ($M_{\Z,d} w = 0$, $\gcd(w)=1$) across all $452$ $h$-matches of $Q_3$ (2), $\Prism^{(2)}$ (24), $K_{2,2,2}$ (123), $W_6$ (208), $\Prism^{(4)}$ (40), $\Prism^{(5)}$ (55); exact unimodular $B_d M_{\Z,d} = I_{m_d}$ checks across all $77$ positive certs ($65$ atlas $q \le 9$ + $K_5$ + $10$ proper $\{1,2\}^6$ $K_4$-subdivisions + $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$); exact $\Prism^{(1)}$ ($\Delta_4=2$) and $\Prism^{(3)}$ ($35$ kernels + $4$ $\Delta_6=3$ + $4$ $\Delta_6=4$) checks. \\
+\texttt{verify\_zero\_float.py} \newline (in \texttt{verify/}) & Pure Python stdlib (\texttt{int}-only), AST $(0,0,0)$ & Self-AST zero-float audit verifying \texttt{(float\_literals, float\_or\_numeric\_lib\_calls\_imports, truediv\_ops) = (0, 0, 0)}; symbolic $K_4^{(s)}$ and $K_4^{\mathrm{bal}}(p)$ cross-check; Kirchhoff Bareiss Matrix-Tree check + exhaustive symmetry-reduced $h$-match search for $G_{7,10}^{(1)}$, $G_{7,10}^{(1)} \oplus_{(1,2)} P_2$, $K_{3,4}$, $M_8$; primitive integer kernel checks ($M_{\Z,d} w = 0$, $\gcd(w)=1$) across all $452$ $h$-matches of $Q_3$ (2), $\Prism^{(2)}$ (24), $K_{2,2,2}$ (123), $W_6$ (208), $\Prism^{(4)}$ (40), $\Prism^{(5)}$ (55); exact unimodular $B_d M_{\Z,d} = I_{m_d}$ checks across all $77$ positive certs ($65$ atlas $q \le 9$ + $K_5$ + $10$ proper $\{1,2\}^6$ $K_4$-subdivisions + $G_{7,10}^{(1)} \oplus_{(4,6)} P_2$); exact two-sided HNF certificates ($U_d M_{\Z,d} = H_d$, $Q_d H_d = M_{\Z,d}$) for $\Prism^{(1)}$ ($\Delta_4=2$) and $\Prism^{(3)}$ ($35$ kernels + $4$ exact $\Delta_6=3$ + $4$ exact $\Delta_6=4$). \\
 \midrule
-\texttt{hp\_check.py} \newline (in \texttt{verify/}) & \texttt{mpmath} (60 working digits, $10^{-50}$ tol.) & 50-digit verification of all $13$ asymptotic limits $\Delta(s)/\dim R \to \{1/8, 1/4, 7/16\}$, balanced $K_4^{\mathrm{bal}}(p)$ ratios, and Hilbert-Poincar\'e series evaluations at $t \in \{1, 1/2, -1\}$ for all $12$ named graphs. \\
+\texttt{hp\_check.py} \newline (in \texttt{verify/}) & \texttt{mpmath} (60 working digits, $10^{-50}$ tol.) & Supplementary 50-digit numerical consistency check (not a proof of symbolic limits) for all $13$ asymptotic ratios $\Delta(s)/\dim R \to \{1/8, 1/4, 7/16\}$, balanced $K_4^{\mathrm{bal}}(p)$ ratios, and Hilbert-Poincar\'e evaluations at $t \in \{1, 1/2, -1\}$ for all $12$ named graphs, cross-asserted directly against \texttt{certs/}. \\
 \midrule
-\texttt{test\_nbc\_bases.py} \newline (in \texttt{tests/}) & \texttt{pytest -v -W error}, NetworkX & Brown-Sagan running example verbatim match; exact NetworkX graph-atlas isomorphism bijection for all $65$ 2-connected graphs ($3 \le p \le 7, q \le 9$); concrete $K_4^{(2)}, K_4^{(3)}$ cross-check; adversarial mod-$p$ rank tests on $\Prism^{(1)}$ and $\Prism^{(3)}$; adversarial certificate tamper rejection; planarity and connectivity audit. \\
+\texttt{test\_nbc\_bases.py} \newline (in \texttt{tests/}) & \texttt{pytest -v -W error}, NetworkX & Separates graph-list verification (NetworkX graph-atlas isomorphism bijection for all $65$ 2-connected graphs with $3 \le p \le 7, q \le 9$; planarity and exact $\kappa(G)$ checks) from algebraic property checks (Brown-Sagan running example verbatim match; concrete $K_4^{(2)}, K_4^{(3)}$ cross-check; exact mod-$p$ rank/corank tests on $\Prism^{(1)}$ and $\Prism^{(3)}$; adversarial certificate tamper rejection). \\
 \midrule
-\texttt{check\_tex\_parity.py} \newline (in \texttt{scripts/}) & Python + \texttt{pdftotext} & Parses numeric cells directly from \texttt{paper/main.tex} against verified certificates, checks author branding, and enforces zero disallowed dashes. \\
+\texttt{check\_tex\_parity.py} \newline (in \texttt{scripts/}) & Python + \texttt{pdftotext} & Parses all numeric cells of Tables~1 to~3 and every printed $h$-vector in Theorem~\ref{thm:char_and_monotone} and Appendix~\ref{app:certs} directly from \texttt{paper/main.tex} against verified certificates, checks author branding, and enforces zero disallowed dashes. \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\subsection{Formalization Boundary and Exported Lean Signatures}
+
+In \texttt{lean/BrownSaganNBC.lean}, the mechanized statements formalize the encoded combinatorial objects: the literal 3D box-minus-ideal lattice count \texttt{countBoxMinus} over \texttt{Nat}, the 15-partition Tutte formula \texttt{dimR\_K4\_partitions}, and the 576 reduced $K_4$ configurations (\texttt{k4Trees} $\times$ \texttt{perms3} $\times$ \texttt{perms3}). The manuscript supplies the analytic bridge from the graph-theoretic Stanley-Reisner quotient $R_F(K_4(\mathbf{a}))$ and arbitrary standard orderings to those encodings (Lemma~\ref{lem:k4_dim} and Theorem~\ref{thm:k4_uniform}(a)). The four flagship exported Lean~4 signatures (checked by \texttt{AuditAxioms.lean} and replayed by \texttt{leanchecker --fresh}) are:
+\begin{verbatim}
+theorem ieCount_eq_countBoxMinus (L0 L1 L2 : Nat) (gens : List Gen3) :
+    ieCount L0 L1 L2 gens = (countBoxMinus L0 L1 L2 gens : Int)
+
+theorem k4_uniform_all_576_double_orderings_fail (s : Nat) (hs : 2 <= s)
+    (T : List Nat) (hT : T in k4Trees)
+    (delP : List Nat) (hdel : delP in perms3)
+    (varP : List Nat) (hvar : varP in perms3) :
+    dimR_K4_partitions [s, s, s, s, s, s] + starMinGapPoly.eval (s : Int)
+      <= (k4CardLDirect 0 s T delP varP : Int)
+    /\ dimR_K4_partitions [s, s, s, s, s, s]
+      < (k4CardLDirect 0 s T delP varP : Int)
+
+theorem k4_balanced_all_p_ge_10_single_fail (p : Nat) (hp : 10 <= p)
+    (T : List Nat) (hT : T in k4Trees)
+    (perm : List Nat) (hperm : perm in perms3) :
+    let s := (p + 2) / 6; let r := (p + 2) % 6
+    dimR_K4_partitions ((balDeltas r).map (fun d => ((s + d : Nat) : Int)))
+      < (k4CardLDirect r s T perm perm : Int)
+
+theorem k4_balanced_double_fail_ge_15 (p : Nat)
+    (hp : p = 10 \/ p = 12 \/ 15 <= p)
+    (T : List Nat) (hT : T in k4Trees)
+    (delP : List Nat) (hdel : delP in perms3)
+    (varP : List Nat) (hvar : varP in perms3) :
+    let s := (p + 2) / 6; let r := (p + 2) % 6
+    dimR_K4_partitions ((balDeltas r).map (fun d => ((s + d : Nat) : Int)))
+      < (k4CardLDirect r s T delP varP : Int)
+\end{verbatim}
+(Unicode operators $\le, \in, \land, \lor$ appear in standard Lean~4 syntax in \texttt{lean/BrownSaganNBC.lean}.)
 
 \subsection{Explicit Edge Lists and Graded \texorpdfstring{$h$}{h}-Vectors}
 
 All graphs are given with $0$-indexed vertex sets $\{0, \dots, p-1\}$:
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
   \item $G_{7,10}^{(1)}$ ($p=7, q=10, k=4$): edges $(0,3)$, $(0,4)$, $(0,5)$, $(0,6)$, $(1,2)$, $(1,3)$, $(1,5)$, $(2,4)$, $(2,6)$, $(4,6)$; $h = (1,4,8,11,8,2)$, $\sum h = 34$.
-  \item $\Prism^{(1)}$ ($p=6, q=9, k=4$): edges $(0,1)$, $(1,2)$, $(2,0)$, $(3,4)$, $(4,5)$, $(5,3)$, $(0,3)$, $(1,4)$, $(2,5)$; $h = (1,4,8,9,4)$, $\sum h = 26$. Characteristic-2 separation witness: $T = \{0,1,3,5,6\}$, chord order $(2,7,8,4)$ (0-based edge indices), $\Delta_2=\Delta_3=1$, $\Delta_4=2$.
+  \item $\Prism^{(1)}$ ($p=6, q=9, k=4$): edges $(0,1)$, $(1,2)$, $(2,0)$, $(3,4)$, $(4,5)$, $(5,3)$, $(0,3)$, $(1,4)$, $(2,5)$; $h = (1,4,8,9,4)$, $\sum h = 26$. Characteristic-2 separation witness: $T = \{0,1,3,5,6\}$, chord order $(2,7,8,4)$ (0-based edge indices), exact two-sided HNF indices $\Delta_2=\Delta_3=1$, $\Delta_4=2$.
   \item $\Prism^{(2)}$ ($p=7, q=10, k=4$): edges $(0,1)$, $(0,3)$, $(0,5)$, $(1,2)$, $(1,5)$, $(2,3)$, $(2,6)$, $(3,6)$, $(4,5)$, $(4,6)$; $h = (1,4,8,11,10,4)$, $\sum h = 38$.
-  \item $\Prism^{(3)}$ ($p=8, q=11, k=4$): edges $(0,1)$, $(1,2)$, $(2,0)$, $(3,4)$, $(4,5)$, $(5,3)$, $(0,3)$, $(1,4)$, $(2,6)$, $(6,7)$, $(7,5)$; $h = (1,4,8,12,13,9,3)$, $\sum h = 50$. Representative $\charF(F) \ne 3$ witness ($\Delta_6=3$): $T=\{1,2,4,5,6,8,9\}$, chord order $(0,10,7,3)$. Representative $\charF(F) \ne 2$ witness ($\Delta_6=4$): $T=\{1,2,4,5,6,8,9\}$, chord order $(10,7,0,3)$.
-  \item $\Prism^{(4)}$ ($p=9, q=12, k=4$): $h = (1,4,8,12,14,12,8,3)$, $\sum h = 62$. $\Prism^{(5)}$ ($p=10, q=13, k=4$): $h = (1,4,8,12,14,13,11,8,3)$, $\sum h = 74$.
+  \item $\Prism^{(3)}$ ($p=8, q=11, k=4$): edges $(0,1)$, $(1,2)$, $(2,0)$, $(3,4)$, $(4,5)$, $(5,3)$, $(0,3)$, $(1,4)$, $(2,6)$, $(6,7)$, $(7,5)$; $h = (1,4,8,11,12,10,4)$, $\sum h = 50$. Representative $\charF(F) \ne 3$ witness (exact $\Delta_6=3$): $T=\{1,2,4,5,6,8,9\}$, chord order $(0,10,7,3)$. Representative $\charF(F) \ne 2$ witness (exact $\Delta_6=4$): $T=\{1,2,4,5,6,8,9\}$, chord order $(10,7,0,3)$.
+  \item $\Prism^{(4)}$ ($p=9, q=12, k=4$): $h = (1,4,8,11,12,12,10,4)$, $\sum h = 62$. $\Prism^{(5)}$ ($p=10, q=13, k=4$): $h = (1,4,8,11,12,12,12,10,4)$, $\sum h = 74$.
   \item Octahedron $K_{2,2,2}$ ($p=6, q=12, k=7$): edges $(0,1)$, $(0,2)$, $(0,4)$, $(0,5)$, $(1,2)$, $(1,3)$, $(1,5)$, $(2,3)$, $(2,4)$, $(3,4)$, $(3,5)$, $(4,5)$; $h = (1,7,20,25,11)$, $\sum h = 64$.
   \item 3-Cube $Q_3$ ($p=8, q=12, k=5$): binary hypercube edges $(a, a \oplus 2^b)$ ($0 \le a < 8$, $b \in \{0,1,2\}$); $h = (1,5,15,29,40,32,11)$, $\sum h = 133$.
   \item Wheel $W_6$ ($p=7, q=12, k=6$): hub $0$ adjacent to $1,\dots,6$ plus rim 6-cycle $(1,2,\dots,6,1)$; $h = (1,6,15,20,15,5)$, $\sum h = 62$.
@@ -548,15 +588,21 @@ cd lean && lake build && lake env lean AuditAxioms.lean \
 
 \begin{thebibliography}{9}
 
+\bibitem{bjo:hsm}
+A.~Bj\"orner,
+\emph{The homology and shellability of matroids and geometric lattices},
+in Matroid Applications, Encyclopedia Math.\ Appl.\ \textbf{40},
+Cambridge Univ.\ Press, Cambridge, 1992, pp.~226 to 283.
+
 \bibitem{bro:cpo}
 J.~I. Brown,
 \emph{Chromatic polynomials and order ideals of monomials},
-Discrete Math.\ \textbf{189} (1998), no.~1-3, 43-68.
+Discrete Math.\ \textbf{189} (1998), no.~1 to 3, 43 to 68.
 
 \bibitem{bs:mbb}
 J.~I. Brown and B.~E. Sagan,
 \emph{Monomial bases for broken circuit complexes},
-European J.\ Combin.\ \textbf{30} (2009), no.~8, 1786-1800,
+European J.\ Combin.\ \textbf{30} (2009), no.~8, 1786 to 1800,
 \texttt{arXiv:math/0601619}.
 
 \bibitem{ek:nbc}
@@ -567,17 +613,22 @@ preprint (2010), \texttt{arXiv:1005.5640}.
 \bibitem{mac:pet}
 F.~S. Macaulay,
 \emph{Some properties of enumeration in the theory of modular systems},
-Proc.\ London Math.\ Soc.\ (2) \textbf{26} (1927), 531-555.
+Proc.\ London Math.\ Soc.\ (2) \textbf{26} (1927), 531 to 555.
+
+\bibitem{pro:dec}
+J.~S. Provan,
+\emph{Decompositions, shellings, and diameters of simplicial complexes and convex polyhedra},
+Ph.D.\ thesis, Cornell University, 1977.
 
 \bibitem{sta:ubc}
 R.~P. Stanley,
 \emph{The upper bound conjecture and Cohen-Macaulay rings},
-Studies in Appl.\ Math.\ \textbf{54} (1975), 135-142.
+Studies in Appl.\ Math.\ \textbf{54} (1975), 135 to 142.
 
 \bibitem{whi:lem}
 H.~Whitney,
 \emph{A logical expansion in mathematics},
-Bull.\ Amer.\ Math.\ Soc.\ \textbf{38} (1932), 572-579.
+Bull.\ Amer.\ Math.\ Soc.\ \textbf{38} (1932), 572 to 579.
 
 \end{thebibliography}
 

@@ -150,13 +150,48 @@ def main():
     }
     assert parsed_t3 == expected_t3, f"Table 3 parity mismatch:\n{parsed_t3}\nvs\n{expected_t3}"
 
-    # 6. Check Prism^(3) exact counts in main.tex against characteristic_certs.json
+    # 6. Check Prism^(3) exact counts and EVERY printed h-vector in main.tex against certified JSONs
     char_certs = json.loads((CERTS_DIR / "characteristic_certs.json").read_text(encoding="utf-8"))
     p3 = char_certs["Prism_3_field_splitting"]
     assert f"\\tau={p3['num_trees']}" in tex, f"Missing Prism^(3) tau={p3['num_trees']} in main.tex"
     assert f"${p3['num_orbits']}$ spanning-tree orbits" in tex, (
         f"Missing Prism^(3) orbits={p3['num_orbits']} in main.tex"
     )
+    assert "90 < 94" in tex, "Expected projected Q_3 rank 90 < 94 in main.tex"
+
+    def fmt_h(vec):
+        return "(" + ",".join(str(x) for x in vec) + ")"
+
+    expected_h_strings = {
+        "G710_1": [1, 4, 8, 11, 8, 2],
+        "G710_1_subdiv_12": [1, 4, 8, 11, 12, 8, 2],
+        "Prism_1": char_certs["Prism_1_char2_witness"]["h_vec"],
+        "Prism_2": neg_certs["Prism_2"]["h_vec"],
+        "Prism_3": p3["h_vec"],
+        "Prism_4": neg_certs["Prism_4"]["h_vec"],
+        "Prism_5": neg_certs["Prism_5"]["h_vec"],
+        "Octahedron_K222": neg_certs["Octahedron_K222"]["h_vec"],
+        "Cube_Q3": neg_certs["Cube_Q3"]["h_vec"],
+        "Wheel_W6": neg_certs["Wheel_W6"]["h_vec"],
+        "K_3_4": [1, 6, 21, 38, 36, 13],
+        "Wagner_M8": [1, 5, 15, 31, 42, 34, 12],
+    }
+    # Parse EVERY printed h = (...) tuple in main.tex and verify every single one is in expected_h_strings!
+    printed_h = re.findall(r"h\s*=\s*\(([0-9,\s]+)\)", tex)
+    assert len(printed_h) >= 13, f"Expected >= 13 printed h-vectors in main.tex, got {len(printed_h)}"
+    valid_h_set = {tuple(v) for v in expected_h_strings.values()}
+    seen_h_set = set()
+    for raw in printed_h:
+        tup = tuple(int(x.strip()) for x in raw.split(","))
+        assert tup in valid_h_set, f"Invalid/unverified printed h-vector h={tup} in paper/main.tex!"
+        seen_h_set.add(tup)
+    assert seen_h_set == valid_h_set, f"Missing expected h-vectors in main.tex: {valid_h_set - seen_h_set}"
+    # Verify exact Prism^(3), Prism^(4), Prism^(5) strings appear next to their names
+    for label, key in [("\\Prism^{(3)}", "Prism_3"), ("\\Prism^{(4)}", "Prism_4"), ("\\Prism^{(5)}", "Prism_5")]:
+        h_str = fmt_h(expected_h_strings[key])
+        assert re.search(re.escape(label) + r"[^\n]*" + re.escape(f"h = {h_str}").replace(r"\ ", r"\s*"), tex), (
+            f"Missing exact {label} h-vector {h_str} in main.tex"
+        )
 
     # 7. Check compiled PDF text if paper/main.pdf exists
     if PDF_PATH.exists():

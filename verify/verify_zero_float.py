@@ -812,6 +812,45 @@ def main():
     assert by_group["subdiv_restores_basis"] == 1
     print(f"[PASS] Positive unimodular B@M=I certs: {len(pos_certs)} total ({dict(by_group)})")
 
+    # Helper: exact two-sided HNF lattice-index certificate check (U @ M = H and Q @ H = M over Z)
+    def verify_two_sided_hnf_cert(m_cols, rows_nonL, hnf_cert, expected_det, expected_nonunit_diag):
+        H_sp = hnf_cert["H_lower_sparse"]
+        U_sp = hnf_cert["U_sparse"]
+        Q_sp = hnf_cert["Q_sparse"]
+        assert len(H_sp) == m_cols and len(U_sp) == m_cols and len(Q_sp) == len(rows_nonL)
+        H_rows = []
+        det = 1
+        nonunit = []
+        for r in range(m_cols):
+            hd = {}
+            for c, v in H_sp[r]:
+                assert 0 <= c <= r, f"H not lower-triangular at ({r},{c})"
+                hd[c] = v
+            diag_v = hd.get(r, 0)
+            assert diag_v > 0, f"Non-positive HNF diagonal at {r}"
+            det *= diag_v
+            if diag_v != 1:
+                nonunit.append(diag_v)
+            H_rows.append(hd)
+        assert det == expected_det, f"HNF det {det} != {expected_det}"
+        assert nonunit == expected_nonunit_diag, f"HNF nonunit diag {nonunit} != {expected_nonunit_diag}"
+        # Verify U @ M == H (proves rowspan_Z(H) <= rowspan_Z(M))
+        for r in range(m_cols):
+            acc = defaultdict(int)
+            for orig_i, uval in U_sp[r]:
+                for c, mval in rows_nonL[orig_i].items():
+                    acc[c] += uval * mval
+            for c in range(m_cols):
+                assert acc.get(c, 0) == H_rows[r].get(c, 0), f"U@M != H at ({r},{c})"
+        # Verify Q @ H == M (proves rowspan_Z(M) <= rowspan_Z(H))
+        for r in range(len(rows_nonL)):
+            acc = defaultdict(int)
+            for j, qval in Q_sp[r]:
+                for c, hval in H_rows[j].items():
+                    acc[c] += qval * hval
+            for c in range(m_cols):
+                assert acc.get(c, 0) == rows_nonL[r].get(c, 0), f"Q@H != M at ({r},{c})"
+
     # Step 5: Characteristic-2 separation (Prism^(1)) and Field-Splitting (Prism^(3))
     char_certs = json.loads((certs_dir / "characteristic_certs.json").read_text(encoding="utf-8"))
     # 5a: Prism^(1)
@@ -836,11 +875,12 @@ def main():
             for c_idx in range(m_cols):
                 assert acc.get(c_idx, 0) == (delta if c_idx == a else 0)
         if d == 4:
+            verify_two_sided_hnf_cert(m_cols, rows_nonL, ent["hnf_cert"], 2, [2])
             w2 = ent["mod_p_kernels"]["2"]
             assert len(w2) == m_cols and any(x % 2 != 0 for x in w2)
             for rd in rows_nonL:
                 assert sum(v * w2[c] for c, v in rd.items()) % 2 == 0
-    print("[PASS] Prism^(1) char-2 separation: B@M = delta*I with delta_2=delta_3=1, delta_4=2 + mod-2 kernel (basis iff char(F) != 2)")
+    print("[PASS] Prism^(1) char-2 separation: exact two-sided HNF (U@M=H, Q@H=M) det=2 + B@M=delta*I + mod-2 kernel (basis iff char(F) != 2)")
 
     # 5b: Prism^(3) exhaustive field-splitting
     p3 = char_certs["Prism_3_field_splitting"]
@@ -889,6 +929,8 @@ def main():
                         else:
                             assert delta in (3, 4)
                             delta6_counts[delta] += 1
+                            exp_nu = [3] if delta == 3 else [2, 2]
+                            verify_two_sided_hnf_cert(m_cols, rows_nonL, ent["hnf_cert"], delta, exp_nu)
                             bad_p = 3 if delta == 3 else 2
                             wp = ent["mod_p_kernels"][str(bad_p)]
                             assert len(wp) == m_cols and any(x % bad_p != 0 for x in wp)
@@ -904,7 +946,7 @@ def main():
                                 assert acc.get(c_idx, 0) == (delta if c_idx == a else 0)
     assert seen_p3 == set(qf_map.keys()) | set(qp_map.keys())
     assert dict(delta6_counts) == {3: 4, 4: 4}
-    print(f"[PASS] Prism^(3) field-splitting: all 43 h-matches certified (35 Z-kernel fail + 4 delta_6=3 [char!=3] + 4 delta_6=4 [char!=2]); 0 universal orderings!")
+    print(f"[PASS] Prism^(3) field-splitting: all 43 h-matches certified by exact two-sided HNF (35 Z-kernel fail + 4 exact det=3 [char!=3] + 4 exact det=4 [char!=2]); 0 universal orderings!")
     print("ZERO_FLOAT_ALL_PASS")
 
 

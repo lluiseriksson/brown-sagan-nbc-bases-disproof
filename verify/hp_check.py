@@ -88,7 +88,14 @@ def main():
         rel = eval_poly_mp(dp, s_huge) / (mp.mpf(16) * s_huge ** 3)
         assert abs(rel - mp.mpf(1)) < tol
 
-    # 3. Hilbert-Poincare series H(t) = sum h_d t^d for all Table 1-3 named graphs
+    # 3. Hilbert-Poincare series H(t) = sum h_d t^d for all 12 named graphs (cross-checked against certs/)
+    import json
+    import pathlib
+
+    certs_dir = pathlib.Path(__file__).resolve().parent.parent / "certs"
+    neg_certs = json.loads((certs_dir / "negative_kernel_certs.json").read_text(encoding="utf-8"))
+    char_certs = json.loads((certs_dir / "characteristic_certs.json").read_text(encoding="utf-8"))
+
     named_h = {
         "K_4^(2)": ([1, 3, 6, 10, 14, 15, 13, 10, 6, 1], 79),
         "G_{7,10}^{(1)}": ([1, 4, 8, 11, 8, 2], 34),
@@ -99,10 +106,18 @@ def main():
         "K_{3,4}": ([1, 6, 21, 38, 36, 13], 115),
         "Wagner M_8": ([1, 5, 15, 31, 42, 34, 12], 140),
         "Prism^(1)": ([1, 4, 8, 9, 4], 26),
-        "Prism^(3)": ([1, 4, 8, 12, 13, 9, 3], 50),
-        "Prism^(4)": ([1, 4, 8, 12, 14, 12, 8, 3], 62),
-        "Prism^(5)": ([1, 4, 8, 12, 14, 13, 11, 8, 3], 74),
+        "Prism^(3)": ([1, 4, 8, 11, 12, 10, 4], 50),
+        "Prism^(4)": ([1, 4, 8, 11, 12, 12, 10, 4], 62),
+        "Prism^(5)": ([1, 4, 8, 11, 12, 12, 12, 10, 4], 74),
     }
+    assert named_h["Prism^(2)"][0] == neg_certs["Prism_2"]["h_vec"]
+    assert named_h["Octahedron K_{2,2,2}"][0] == neg_certs["Octahedron_K222"]["h_vec"]
+    assert named_h["Cube Q_3"][0] == neg_certs["Cube_Q3"]["h_vec"]
+    assert named_h["Wheel W_6"][0] == neg_certs["Wheel_W6"]["h_vec"]
+    assert named_h["Prism^(1)"][0] == char_certs["Prism_1_char2_witness"]["h_vec"]
+    assert named_h["Prism^(3)"][0] == char_certs["Prism_3_field_splitting"]["h_vec"]
+    assert named_h["Prism^(4)"][0] == neg_certs["Prism_4"]["h_vec"]
+    assert named_h["Prism^(5)"][0] == neg_certs["Prism_5"]["h_vec"]
     t_half = mp.mpf(1) / mp.mpf(2)
     for name, (h, exp_sum) in named_h.items():
         h1 = eval_poly_mp(h, 1)

@@ -155,13 +155,13 @@ def test_adversarial_prism3_field_splitting():
 
     dm3 = vzf.build_M_nonL_Z(p3["n_verts"], es, circs, set(w_bad3["tree"]), tuple(w_bad3["perm"]), p3["h_vec"])
     m6_3, rows6_3 = dm3[6]
-    assert rank_mod_p(m6_3, rows6_3, 3) < m6_3
+    assert rank_mod_p(m6_3, rows6_3, 3) == m6_3 - 1
     for prime in (2, 5, 7, 11):
         assert rank_mod_p(m6_3, rows6_3, prime) == m6_3
 
     dm2 = vzf.build_M_nonL_Z(p3["n_verts"], es, circs, set(w_bad2["tree"]), tuple(w_bad2["perm"]), p3["h_vec"])
     m6_2, rows6_2 = dm2[6]
-    assert rank_mod_p(m6_2, rows6_2, 2) < m6_2
+    assert rank_mod_p(m6_2, rows6_2, 2) == m6_2 - 2
     for prime in (3, 5, 7, 11):
         assert rank_mod_p(m6_2, rows6_2, prime) == m6_2
 
@@ -209,9 +209,11 @@ def test_planarity_connectivity_and_self_duality():
     for G in (g7_1, prism2):
         assert nx.check_planarity(G)[0]
         assert nx.node_connectivity(G) == 2
-    for G in (Q3, octa, W6):
+    for G in (Q3, W6):
         assert nx.check_planarity(G)[0]
-        assert nx.node_connectivity(G) >= 3
+        assert nx.node_connectivity(G) == 3
+    assert nx.check_planarity(octa)[0]
+    assert nx.node_connectivity(octa) == 4
     for G in (K34, M8):
         assert not nx.check_planarity(G)[0]
         assert nx.node_connectivity(G) == 3
