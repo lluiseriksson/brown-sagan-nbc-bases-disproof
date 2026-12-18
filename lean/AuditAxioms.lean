@@ -1,0 +1,24 @@
+import BrownSaganNBC
+
+#print axioms BrownSaganNBC.product_card_factorization
+#print axioms BrownSaganNBC.product_card_strict_excess
+#print axioms BrownSaganNBC.signPow_sq_eq_one
+#print axioms BrownSaganNBC.monomialSign_sq_eq_one
+#print axioms BrownSaganNBC.dotInt_zero_implies_mod_zero
+#print axioms BrownSaganNBC.primitive_vector_nonzero_mod_p
+#print axioms BrownSaganNBC.left_inverse_entry_mod_p
+#print axioms BrownSaganNBC.ieCount_eq_countBoxMinus
+#print axioms BrownSaganNBC.NLin.truncSub_sound
+#print axioms BrownSaganNBC.NPoly3.eval_mul3
+#print axioms BrownSaganNBC.NPoly3.eval_pos_of_isPos
+#print axioms BrownSaganNBC.ieNPoly_sound
+#print axioms BrownSaganNBC.Poly3.eval_shiftToNPoly
+#print axioms BrownSaganNBC.dimR_K4_partitions_eq_bal_poly
+#print axioms BrownSaganNBC.starMinGapPoly_ge_3
+#print axioms BrownSaganNBC.k4_uniform_all_576_double_orderings_fail
+#print axioms BrownSaganNBC.k4_uniform_exact_4_single_and_13_double_classes
+#print axioms BrownSaganNBC.k4_balanced_all_p_ge_10_single_fail
+#print axioms BrownSaganNBC.k4_balanced_double_fail_ge_15
+#print axioms BrownSaganNBC.k4_s2_concrete_dim_79
+#print axioms BrownSaganNBC.k4_s2_concrete_star_card_82
+#print axioms BrownSaganNBC.NPoly3.eval_sub

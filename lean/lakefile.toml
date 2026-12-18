@@ -1,0 +1,11 @@
+name = "brown_sagan_nbc"
+version = "0.1.0"
+defaultTargets = ["BrownSaganNBC", "AuditAxioms"]
+
+[[lean_lib]]
+name = "BrownSaganNBC"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "AuditAxioms"
+leanOptions = { warningAsError = true }

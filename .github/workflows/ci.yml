@@ -1,0 +1,69 @@
+name: Verify Brown-Sagan & Egilsson-Kubitzke Disproof Suite
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python verification dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest mpmath matplotlib networkx
+
+      - name: Verify SHA256SUMS integrity
+        run: sha256sum --check SHA256SUMS
+
+      - name: Layer 2 - Zero-float exact verification (AST=(0,0,0))
+        run: python3 verify/verify_zero_float.py
+
+      - name: Layer 3 - 50-digit mpmath precision check
+        run: python3 verify/hp_check.py
+
+      - name: Layer 4 - Pytest with -W error
+        run: pytest -v -W error tests/
+
+      - name: Layer 5 - TeX parity audit
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          python3 scripts/check_tex_parity.py
+
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Layer 1 - Lean 4.36.0 pure-Init build, axiom audit, and fresh kernel replay
+        run: |
+          cd lean
+          lake build
+          lake env lean AuditAxioms.lean > audit_out.txt
+          cat audit_out.txt
+          python3 -c '
+          import re
+          txt = open("audit_out.txt", "r", encoding="utf-8").read()
+          lines = [l for l in txt.splitlines() if ("depends on axioms:" in l or "does not depend on any axioms" in l)]
+          assert len(lines) == 22, f"Expected 22 audited theorems, got {len(lines)}"
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for l in lines:
+              if "does not depend on any axioms" in l:
+                  continue
+              m = re.search(r"\[([^\]]*)\]", l)
+              assert m, f"Malformed axiom line: {l}"
+              axs = {x.strip() for x in m.group(1).split(",") if x.strip()}
+              assert axs.issubset(allowed), f"Disallowed axiom in: {l}"
+          print("CI_AXIOM_AUDIT_PASS: 22/22 theorems <= {propext, Classical.choice, Quot.sound}")
+          '
+          lake env leanchecker --fresh BrownSaganNBC
+          rm -f audit_out.txt
